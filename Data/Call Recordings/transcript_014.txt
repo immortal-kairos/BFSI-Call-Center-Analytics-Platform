@@ -1,0 +1,24 @@
+======================================================================
+CALL TRANSCRIPT
+======================================================================
+
+Agent: Thank you for calling Horizon Bank. My name is Priya. How may I assist you today?
+Customer: Hi Priya, I am Pooja Agarwal. I received an email and SMS from the bank saying my KYC needs to be updated. I wanted to understand what documents I need to submit and how. My customer ID is CUST-554433.
+Agent: Thank you, Ms. Agarwal. Let me check your KYC status. Could you please confirm your date of birth?
+Customer: It is 20th February 1993.
+Agent: Thank you. I can see that your KYC is due for an update as per RBI guidelines. Your current KYC was last updated in 2021 and needs to be refreshed. You need to submit one proof of identity and one proof of address. For proof of identity, you can submit your Aadhaar card, PAN card, passport, or voter ID. For proof of address, you can submit your Aadhaar card, utility bill not older than 3 months, bank statement, or rent agreement.
+Customer: I have my Aadhaar card and a recent electricity bill. Can I submit both?
+Agent: Yes, the Aadhaar card can serve as both proof of identity and proof of address since it has both your photo and your address. Along with the documents, we also need a recent passport-size photograph. You can submit everything online through our mobile app or net banking portal. Just go to the KYC section, upload clear photos or scanned copies of the documents, and submit.
+Customer: Is there a deadline for this? The email said something about account freeze.
+Agent: You currently have 30 days from the date of the notification to complete your KYC update. If the KYC is not updated within this period, the account operations will be restricted. This means you will not be able to make outward transactions, but you can still receive credits. Once you submit the documents, the verification takes 3 to 5 working days. I would recommend doing it as soon as possible to avoid any inconvenience.
+Customer: Okay, I will do it today through the app. Do I need to do anything else?
+Agent: Just make sure the document images are clear and all four corners are visible. Blurry or incomplete uploads may be rejected, which would require you to resubmit. Also, please ensure that the address on your Aadhaar matches your current address. If there is a mismatch, you would need to submit a separate address proof like a utility bill.
+Customer: My Aadhaar address is the same as my current address, so that should not be an issue. Thank you for the clear instructions, Priya.
+Agent: You are welcome, Ms. Agarwal. Is there anything else I can help you with?
+Customer: No, that is all. Goodbye.
+Agent: Thank you for calling Horizon Bank. Have a great day. Goodbye.
+
+======================================================================
+Total segments: 30
+Duration: 03:20
+======================================================================

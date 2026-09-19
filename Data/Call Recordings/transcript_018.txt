@@ -1,0 +1,28 @@
+======================================================================
+CALL TRANSCRIPT
+======================================================================
+
+Agent: Thank you for calling Horizon Bank. My name is Neha. How may I help you today?
+Customer: I want to speak to your manager. This is the fourth time I am calling about the same issue and nobody seems to care. I am absolutely done with this bank.
+Agent: I understand you are frustrated, Mr. Gupta, and I am truly sorry for the experience you have had. I want to help resolve this for you. Before I connect you to a supervisor, could you please let me know what the issue is so I can see if I can resolve it for you right now?
+Customer: The issue is that your bank has been deducting monthly maintenance charges of Rs 500 from my salary account for the past 6 months when I was clearly told there would be no charges for the first year. I have called three times before and each time the agent promised to reverse the charges and it never happened. Rs 3,000 has been deducted and nobody gives a damn.
+Agent: Mr. Gupta, I completely understand your anger and I apologize that this has not been resolved despite your previous calls. This is unacceptable, and I want to fix this for you today. Could you please provide your account number so I can look at the complete history?
+Customer: Account number is SB-2024-99001. I opened this account in January this year at the Andheri West branch. The relationship manager, Sanjay, specifically told me there would be no charges for 12 months. I even have the account opening form where it says zero charges for the first year.
+Agent: Thank you. Let me pull up your account. I can see the salary account that was opened in January. I also see the maintenance charges of Rs 500 per month from February through July, totaling Rs 3,000. Let me check the account opening details and the fee structure that was applied. I can see here that the system has your account categorized as a regular savings account rather than a salary account. That is likely why the charges are being applied. This appears to be a classification error at the time of account opening.
+Customer: That is your bank's mistake, not mine. I submitted my company's salary letter and employment proof. Why was it not set up correctly? And why has nobody fixed this in three previous calls?
+Agent: You are absolutely right, Mr. Gupta, and I take full responsibility for this on behalf of the bank. This should have been resolved on your very first call. I can see notes from your previous interactions, and while the agents did flag the issue, it appears the reclassification request was not properly processed. I am fixing this right now. I am changing your account type from regular savings to salary account effective immediately. This will stop any future maintenance charges.
+Customer: What about my Rs 3,000? I want every single rupee back. Not next week, not in 7 working days. Today.
+Agent: I am processing the reversal of Rs 3,000 right now. Since this is a bank error, the refund will be credited to your account within 24 hours. You will receive an SMS confirmation once it is done. I am also adding an interest component of Rs 50 as a goodwill gesture for the inconvenience caused over the past 6 months.
+Customer: Fifty rupees? You think fifty rupees compensates for the time I spent calling your bank four times, the stress, and the fact that nobody bothered to follow up?
+Agent: You are right, Mr. Gupta. No amount can truly compensate for the experience you have had. What I can do is escalate this to our branch operations head and request a formal review of why your account was misclassified and why your previous requests were not processed. I will also ensure that the relationship manager, Sanjay, from your branch is made aware and follows up with you personally. Would it be okay if I arrange a call back from the branch manager tomorrow?
+Customer: Yes, I want the branch manager to call me. And I want a written apology from the bank acknowledging their mistake. I am also filing a complaint with the banking ombudsman if this is not resolved to my satisfaction.
+Agent: I completely understand your position, Mr. Gupta. I am documenting everything in your case file, including the account misclassification, the delayed resolution across four calls, and the financial impact. I am raising a formal service complaint with reference number COMP-2024-55432. You will receive a confirmation email with the complete details and the resolution steps. The branch manager will call you between 10 AM and 12 PM tomorrow. Is there a preferred time that works for you?
+Customer: Anytime after 11 AM is fine. And Neha, I want to say that you are the first person who actually seemed to understand the problem and did something about it. The previous agents were useless.
+Agent: Thank you for that, Mr. Gupta. I wish this had been resolved much sooner. I am committed to making sure you do not have to call about this again. Is there anything else I can assist you with?
+Customer: No, just make sure what you promised happens. The refund, the reclassification, the branch manager call, and the written apology. Goodbye.
+Agent: I will personally follow up on each of these, Mr. Gupta. You have my word. Thank you for your patience and for giving us the chance to make this right. Goodbye.
+
+======================================================================
+Total segments: 82
+Duration: 07:30
+======================================================================

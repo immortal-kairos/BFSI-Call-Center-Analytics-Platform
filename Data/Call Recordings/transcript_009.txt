@@ -1,0 +1,26 @@
+======================================================================
+CALL TRANSCRIPT
+======================================================================
+
+Agent: Thank you for calling Horizon Bank. My name is Arjun. How may I assist you today?
+Customer: Hi Arjun, my name is Kavita Reddy. I applied for a home loan about two weeks ago and I wanted to check the status. My application reference number is HL-2024-11987.
+Agent: Thank you, Ms. Reddy. Let me look up your application. Could you please verify your date of birth?
+Customer: Sure, it is 3rd September 1990.
+Agent: Thank you. I have your home loan application for Rs 45 lakhs for a property in Whitefield, Bangalore. Good news, Ms. Reddy, your application has been approved in principle. The loan amount of Rs 45 lakhs has been sanctioned at an interest rate of 8.7 percent per annum with a tenure of 20 years. Your monthly EMI would be approximately Rs 39,400.
+Customer: Oh, that is wonderful news! I have been waiting anxiously for this. What are the next steps?
+Agent: Congratulations, Ms. Reddy. The next steps are as follows. You will receive a sanction letter via email within the next 24 hours. You need to sign and return the sanction letter along with the following documents: original property sale agreement, latest 2 months salary slips, latest 6 months bank statements, and processed property documents including Khata and tax receipts.
+Customer: Okay, I have most of these documents ready. How long do I have to submit them?
+Agent: You need to submit the documents within 30 days of the sanction letter date. Once all documents are received and verified, our legal team will conduct a property verification which typically takes 5 to 7 working days. After that, the loan disbursement will be processed. The entire process usually takes about 2 to 3 weeks from document submission.
+Customer: That sounds reasonable. Is there anything I should be aware of regarding the processing fee?
+Agent: The processing fee of 0.5 percent of the loan amount, which is Rs 22,500, has already been deducted from your account at the time of application. This includes the legal verification charges as well. There are no hidden charges. You will also need to arrange for property insurance which is mandatory for home loans. We have tied up with our insurance partners who can offer you competitive premiums.
+Customer: Okay, I will look into the insurance. Can I make part prepayments on this loan later?
+Agent: Absolutely. You can make part prepayments after 12 months from the date of disbursement. There is no prepayment penalty for individual borrowers as per RBI guidelines. You can prepay any amount through net banking or at your branch. Each prepayment will reduce either your EMI or the remaining tenure, whichever you prefer.
+Customer: That is good to know. Thank you for all the information, Arjun. You have been very thorough.
+Agent: Thank you, Ms. Reddy. We are excited to support your home purchase. Please do not hesitate to call us if you have any questions during the documentation process. Is there anything else I can help with?
+Customer: No, that is all for now. Looking forward to receiving the sanction letter. Goodbye.
+Agent: Thank you for choosing Horizon Bank, Ms. Reddy. Have a great day. Goodbye.
+
+======================================================================
+Total segments: 42
+Duration: 04:05
+======================================================================

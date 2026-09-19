@@ -1,0 +1,38 @@
+checklist_id,call_type,step_number,step_description,is_mandatory,expected_phrase_or_action
+GJ-001,Card Blocking,1,Greet customer and acknowledge urgency of the situation,Yes,Agent says greeting with name and acknowledges the urgency immediately
+GJ-002,Card Blocking,2,Verify customer identity using registered mobile or account number,Yes,Agent asks for mobile number or account number and sends OTP for verification
+GJ-003,Card Blocking,3,Confirm the last 4 digits of the card to be blocked,Yes,Agent asks customer to confirm last 4 digits before proceeding with block
+GJ-004,Card Blocking,4,Immediately hot-list/block the card in the system,Yes,Agent confirms card has been blocked and no further transactions will be processed
+GJ-005,Card Blocking,5,Check and inform about recent transactions for unauthorized usage,Yes,Agent reviews recent transactions and confirms whether any unauthorized activity occurred
+GJ-006,Card Blocking,6,Offer replacement card and explain delivery timeline,Yes,"Agent offers replacement card, mentions 5-7 working days, and fees if applicable"
+GJ-007,Card Blocking,7,Suggest alternative faster options like branch visit for instant card,No,Agent mentions visiting home branch for instant card issuance
+GJ-008,Card Blocking,8,Close the call with reassurance and provide contact information,Yes,"Agent thanks customer, reassures them, and says goodbye professionally"
+GJ-009,Fraud Report,1,Greet customer and express empathy for the situation,Yes,"Agent greets with name, apologizes for the situation, and shows empathy"
+GJ-010,Fraud Report,2,"Verify customer identity with DOB, CVV, or registered details",Yes,Agent verifies identity using at least 2 verification factors
+GJ-011,Fraud Report,3,Confirm the fraudulent transaction details with the customer,Yes,"Agent reads out the transaction amount, merchant name, and date for confirmation"
+GJ-012,Fraud Report,4,Immediately block the compromised card to prevent further loss,Yes,Agent blocks the card and confirms it to the customer
+GJ-013,Fraud Report,5,Raise a chargeback/dispute under fraud protection policy,Yes,Agent raises dispute and explains the zero liability policy or fraud protection
+GJ-014,Fraud Report,6,Inform about provisional credit timeline and investigation process,Yes,Agent explains provisional credit within 2 days and investigation timeline of 7-10 working days
+GJ-015,Fraud Report,7,Offer virtual card as interim solution for online transactions,No,Agent offers virtual credit card for immediate use while physical card is being dispatched
+GJ-016,Fraud Report,8,Advise customer on security best practices and monitoring,Yes,"Agent recommends changing passwords, monitoring other accounts, and enabling transaction alerts"
+GJ-017,Fraud Report,9,Confirm replacement card dispatch and provide dispute reference number,Yes,Agent confirms replacement card is being sent and provides a reference number for the dispute
+GJ-018,Loan Inquiry,1,Greet customer and ask how to assist,Yes,Agent greets with name and asks how they can assist
+GJ-019,Loan Inquiry,2,Verify customer identity with DOB or other security question,Yes,Agent asks for DOB or security question for verification before sharing loan details
+GJ-020,Loan Inquiry,3,Pull up loan account and confirm key details with customer,Yes,"Agent reads out loan amount, tenure, interest rate, and confirms with customer"
+GJ-021,Loan Inquiry,4,"Answer the specific query (EMI, status, prepayment, etc.)",Yes,Agent provides clear and accurate answer to the customer's specific loan query
+GJ-022,Loan Inquiry,5,Offer additional relevant information proactively,No,"Agent offers related info like prepayment options, next steps, or document requirements"
+GJ-023,Loan Inquiry,6,Close the call professionally,Yes,"Agent thanks customer, asks if anything else is needed, and says goodbye"
+GJ-024,Complaint Escalation,1,Acknowledge customer frustration without being defensive,Yes,"Agent listens actively, acknowledges frustration, and does not make excuses"
+GJ-025,Complaint Escalation,2,Verify customer identity before accessing account,Yes,Agent verifies identity before making any changes or accessing sensitive information
+GJ-026,Complaint Escalation,3,Review the complete history and previous interaction notes,Yes,Agent checks previous call notes and acknowledges the history of the issue
+GJ-027,Complaint Escalation,4,Take ownership and provide immediate resolution where possible,Yes,Agent takes responsibility and resolves the issue or provides concrete next steps
+GJ-028,Complaint Escalation,5,Provide a formal complaint reference number,Yes,Agent generates a complaint reference number and shares it with the customer
+GJ-029,Complaint Escalation,6,Arrange callback from supervisor or branch manager,Yes,Agent arranges a specific callback with timeline from a senior person
+GJ-030,Complaint Escalation,7,Document all commitments made during the call,Yes,Agent reads back all actions promised and timelines for customer confirmation
+GJ-031,Account Opening,1,Greet customer warmly and welcome them to the bank,Yes,"Agent greets with name, expresses enthusiasm about the customer choosing the bank"
+GJ-032,Account Opening,2,Explain all available account types with features and benefits,Yes,Agent describes at least 2-3 account types with key differentiators
+GJ-033,Account Opening,3,Provide interest rates and fee structure clearly,Yes,"Agent shares interest rates, minimum balance, maintenance charges transparently"
+GJ-034,Account Opening,4,Explain the documentation requirements,Yes,Agent lists all required documents for account opening
+GJ-035,Account Opening,5,Describe the online/offline account opening process,Yes,Agent explains the video KYC or branch visit process step by step
+GJ-036,Account Opening,6,Mention any ongoing offers or fee waivers,No,Agent informs about fee waivers for online opening or promotional offers
+GJ-037,Account Opening,7,Cross-sell related products like credit card or insurance,No,"Agent mentions credit card pre-approval, insurance, or other relevant products"

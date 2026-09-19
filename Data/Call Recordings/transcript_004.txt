@@ -1,0 +1,20 @@
+======================================================================
+CALL TRANSCRIPT
+======================================================================
+
+Agent: Hi, thank you for calling PowerUpCompany. This is Candice. How may I help you?
+Customer: Hi Candice. So I am calling because you guys overcharged me. My subscription to you guys is supposed to be a flat rate $30 per month. But for some reason, I am seeing $33 on my paper bill for the month of July. So I don't know what's going on. I would really appreciate an explanation on this.
+Agent: Sure, I'll be happy to pull up your account now and check the billing details for you. Can I have your account number together with your first and last name? Sure, it's 12345 and my full name is Joan Williams. Thank you, Joan. Just give me a few seconds to pull up your account. It was for the month of July this year, right? July 2020? That's right. Okay, let me see that. Okay, I have your account pulled up now and I'm only seeing a $30 charge for the month of July this year. Could you check your bill and review the amount?
+Customer: No, that can't be right. I am literally holding my bill right now and it says July and it says $33 in big, bald letters. So maybe the charge was moved to June or August? I don't know. All I know is that you're overcharging me and it's written on my paper bill. Yes, Joan, I also checked
+Agent: your other months charges this year from January to July 2020 and all of these months, you were only charged $30. Let me just check further though, your last year. Oh, although I am seeing a $33 charge here, but this was way back last year on July 2019. Would you mind checking the year of the billing paper you're holding right now?
+Customer: Oh, oh my god, Candice, I'm so so sorry to have wasted your time. I really thought this was a recent bill. No, don't worry about it, Joan, you're fine. This bill was literally on my table this morning. I must have dropped it when I was throwing garbage this morning, so embarrassing, my bad.
+Agent: Oh, no problem. It happens, I mean, it happens to all of us, you know.
+Customer: I know right. Anyway, Candice, I won't waste any more of your time and thank you so much for your
+Agent: patience. You're welcome, Joan. Is there anything else that I can help you with today, maybe?
+Customer: No, that's all Candice. I won't waste any more of your time. Have a good one.
+Agent: Have a good one, Joan. Thank you for calling power up. Bye. Bye, Candice.
+
+======================================================================
+Total segments: 25
+Duration: 03:15
+======================================================================

@@ -1,0 +1,435 @@
+call_id,call_date,call_time,duration,duration_seconds,agent_name,agent_id,customer_name,customer_id,call_type,call_category,primary_intent,transcript_file,recording_file,language,channel,queue,wait_time_sec,is_synthetic,full_transcript
+CALL_001,2024-07-15,10:30:00,04:27,267,Sandra,AGT-1001,Unknown Male,CUST-8001,Delivery Delay Complaint,Complaint,complaint_escalation,transcript_001.txt,CALL_001.mp3,English,Inbound,General Support,45,No,"CALL TRANSCRIPT
+======================================================================
+Agent: Thank you for calling Express Delivery Services. My name is Sandra. How can I assist you today?
+Customer: I am so angry. Honestly, I've had it with you people. This delivery service is a joke. My package is late, and I don't want to hear any more excuses. I need it now, not tomorrow, not next week. Seriously, I've had it up to here trying to get through to you guys.
+Agent: I'm really sorry to hear that, sir. I completely understand how upsetting it is when something important doesn't arrive on time. Let me gather some more details about what's going on with your order so I can help resolve this as quickly as possible. Could you let me know your order number, please?
+Customer: Yeah, hold on a sec. Where the hell did I put that? All right, here it is. The number is 888356-13. But honestly, what difference does it make? It will probably just tell me it's stuck somewhere, like every other time. I'm tired of this run around with you people.
+Agent: I can imagine your frustration, sir. It must be exhausting to keep calling and not get the answers you need. Let's see if we can change that today. I'll take a look at your order right now and give you a clear update. Please hold on for just a moment. Thank you for your patience. It looks like the recent storms in your area have delayed your package at the shipping facility. I completely understand this isn't the news you wanted to hear, especially with how it's impacting your package. I do apologize for the inconvenience.
+Customer: Storms? Come on, Sandra. It's always something, isn't it? First it's system issues. Then high volume. And now it's the weather. I'm so fed up with this. You guys should have a backup plan for things like this.
+Agent: I realize it can be quite frustrating when you've been told different things each time, and I completely understand how it feels like you're being left in the dark. What I can tell you is that the storms caused some widespread delays, but the good news is your package is now back on track and should arrive tomorrow. I can see that it left our shipping facility a few hours ago.
+Customer: Tomorrow? That's not exactly a solution, is it? I've got a customer waiting on me and this delay is making me look bad. How am I supposed to explain this to them?
+Agent: I completely understand how this delay is putting you in a difficult position with your customer, and I'm really sorry it's caused you so much stress. While I can't change the weather, what I can do is make sure your package gets the priority it needs now that it's back in transit. I'll also personally follow up with you tomorrow to make sure it's arrived on time, so you won't have to worry about chasing down updates.
+Customer: Well, I suppose that's better than nothing, but I'm still stuck explaining this mess to my customer. Not exactly looking forward to that conversation.
+Agent: I completely understand. I know it must be very challenging when you're the one facing your customer's frustration, but on the bright side, at least you have a concrete update to share with them now, and you can let them know it's arriving tomorrow. Plus, I'll be here to follow up and make sure everything's on track. It sounds like you've been handling this situation really well, given how much is out of your control.
+Customer: I guess that's true. I've been doing what I can, but it's still been a major headache.
+Agent: I can only imagine, sir, but your persistence shows you're dedicated to your customer, and that's something not everyone has. I'm confident that once the package arrives tomorrow, you'll be able to smooth things over. It's just one last hurdle, and I'll make sure you're supported all the way.
+Customer: Well, I appreciate you saying that. I've been pretty frustrated, but at least I know you're trying to help. You've been a lot nicer than the other agents I spoke to.
+Agent: I really appreciate you trusting me with this. You've been more than patient, and we're almost at the finish line. I'll keep an eye on your order, and we'll personally reach out tomorrow to confirm it's been delivered. Does that sound all right?
+Customer: Yeah. That works for me. Let's hope this is the last time I have to deal with this.
+Agent: I truly hope so too. Thank you again for your understanding. I'll be in touch tomorrow, and I hope your day starts looking up from here.
+Customer: All right. Thanks for your help. We'll see how it goes tomorrow.
+Agent: Thank you, sir. Take care, and I will touch base with you again tomorrow.
+Customer: I really hope I get that package tomorrow.
+Agent: I'm confident you will, sir. Goodbye.
+======================================================================"
+CALL_002,2024-07-15,11:15:00,05:36,336,Candace,AGT-1002,Tabitha Ratchid,CUST-8002,Lost Parcel,Complaint,complaint_escalation,transcript_002.txt,CALL_002.mp3,English,Inbound,Order Support,30,No,"CALL TRANSCRIPT
+======================================================================
+Customer: Thank you for calling Quaschaon. This is Candace. How may I help you?
+Agent: I still have not received my order. You said I would receive it on the 20th. It's how the 22nd. Still nothing. I don't know what's going on, but if it's not too much of a bother to you, I would really, really, really know love to get what I paid for. You know what I mean?
+Customer: Oh, if it's beyond the promise delivery date, we definitely need to look into that. May have your order number and your full name so I can check for you.
+Agent: That's exactly what I'm thinking. Like, I don't understand what was taking so long. Anyway, the order number is 498. 4977. And my name is Tabitha Ratchid.
+Customer: Thank you, Tabitha. I will now go ahead and pull up your order and hopefully I can give you an immediate answer one moment. Please. Go ahead. Thank you. Okay, like what you said, the estimated delivery date is on the 20th. It's not 20 seconds. So it's two days late. Normally, when a person is late like this, we send an email informing you of the delay. So let me visit the FedEx website and track it.
+Agent: Thank you, Candace. That would be appreciated. I actually haven't tried tracking it on the FedEx website since you already give me the delivery date through email. So yes, please go ahead.
+Customer: Okay. According to the FedEx note here, your parcel was delivered on the 20th at 10 a.m. It said that it was left on the front porch. Have you tried checking your front porch?
+Agent: What? What? What? What you're kidding, right? Okay. Okay. First of all, my apartment has no front porch. Second, the only way to deliver parcels in a residence is by leaving them to the concierge. Third, I was at home the whole day on the 20th and no one literally no one knocked on my door or called my number to notify me of a parcel. So whatever this FedEx guy is saying, his lying. Okay. His lying.
+Customer: Yes, that's definitely odd. Have you tried checking with your buildings concierge to see if they have kept a package for you?
+Agent: I just checked this morning and the answer is no. Otherwise, I wouldn't be calling you.
+Customer: Yeah. Your neighbors also wouldn't happen to receive it, right? Since as you said, all parcels go to the concierge.
+Agent: Correct. And if the note says he left it on my doorstep, again, that's impossible. No one can access our doorsteps here except us 10. So there's clearly a mistake here.
+Customer: Yes, that makes sense. So here's what we're going to do a tab with it is likely that FedEx delivered the order to the wrong address. So I will file a PDF and our claim on your behalf. It means parcel delivered not received. What this does is to let FedEx investigate to find your missing parcel. And after the investigation, we will either refund, replace or find your missing parcel. Okay. Yeah. And for me to initiate the claim, I will send you an email right now. Please reply to that email confirming that you have not received your parcel. Your response to that email is very important because that will serve as the documentation proving to FedEx that you are requesting for us to file a claim on your behalf.
+Agent: Okay. Whatever happens. I'm going to get my refund though, right?
+Customer: You're right. Of course. And the sooner they find your parcel, the better. By the way, in the event that the parcel isn't recovered, would you prefer a replacement or refund?
+Agent: I need to replace them for that. I don't want to refund.
+Customer: Okay. I will make note of that. And after the investigation, which usually takes five to seven business days, I will check with the supplier for its availability availability. And then they can process the replacement for you.
+Agent: Okay. It's disappointing that this is to happen. But okay, whatever. At least I don't have to file a dispute. To be honest, I was already thinking of calling my bank this morning and filing a dispute.
+Customer: Yes. This is definitely not the experience that we want you to have, but we will try our best to make this as easy as possible for you considering the situation. I will also keep this case in progress. So whatever questions you might have during the investigation, you just reply to the same email thread. And I will be there to answer your questions.
+Agent: So let me get this straight. Seven business days for the investigation. And if it isn't found, you're going to check with a team if it's available. And if it's available, another seven days to deliver the replacement.
+Customer: Yes, Tabitha. That's correct. But of course, if they find the parcel during the investigation, then you don't need to wait that long. That's already the maximum timeframe.
+Agent: Yeah. Well, I hope they do, but I honestly don't have much hope for it. But okay, replacement's fine, I guess.
+Customer: Okay, yeah, I cannot guarantee that 100% that they would find your missing parcel, but there have been cases in the past when they did find the missing parcel. I will, of course, update you throughout the process.
+Agent: Okay. So I guess that's my best option. What do you need me to do? Just reply to your email saying that I didn't receive a parcel.
+Customer: That's correct. I have just sent you the email.
+Agent: All right. I will reply in five minutes. I'm going to have my lunch break. What's your name again? Candace. All right. Candace. Thank you so much for that. So I need for now. I have to go. Bye.
+Customer: Enjoy your lunch, Tabitha. Thank you for calling. Who's Sean? Bye. All right.
+======================================================================"
+CALL_003,2024-07-15,14:00:00,07:09,429,Claire,AGT-1003,Tabitha Ratchid,CUST-8002,Lost Parcel - Second Call,Complaint,complaint_escalation,transcript_003.txt,CALL_003.mp3,English,Inbound,Order Support,120,No,"CALL TRANSCRIPT
+======================================================================
+Agent: Thank you for calling Quistion. This is Claire. How may I help you today?
+Customer: I still have not received my order. You said I would receive it on the 20th. So the 22nd still nothing. I don't know what's going on but if it's not too much of a bother to you I would really really love to get what I paid for. You know what I mean? Okay. You may have the order number and your first name. 498 4977 Tabitha Ratchid.
+Agent: Thank you. Let me just check that here.
+Customer: I mean it's ridiculous. If there's a delay you could just tell me it's not like you don't have my email or anything. You didn't notify me at all. If I forgot that I'd ordered it, which by the way happens sometimes, then I'd completely be paying for nothing.
+Agent: One moment please. Well I check your order's status.
+Customer: Unbelievable. Are you even listening to me?
+Agent: I am. That's why I'm going to check this status for you. Okay. Okay. Fine. Go ahead. Thank you. Okay. According to the FedEx note here, your parcel was delivered on a 20th at 10 AM and it was left on the front porch according to the notes.
+Customer: What? You're you're kidding, right? Okay. Okay. First of all, my apartment has no front porch. Second, the only way to deliver parcels in a residence is by leaving them to the concierge. That's it. Third, I was at home the whole day on the 20th and no one. Literally no one knocked on my door or called my number to notify me of a parcel. So whatever this FedEx guy is saying, he's lying. Okay. He's lying.
+Agent: Have you tried checking with the buildings concierge to see if they have kept a package for you or
+Customer: I just checked this morning and the answer is no. There's no parcel. Otherwise it would have been
+Agent: calling you. How about your neighbors? Have you checked with them to see if they received your parcel? Just what light of questioning is this? Are you saying that my neighbors stole my parcel? No. No, no, no. I'm not saying that what I'm saying is they might have received your parcel
+Customer: while you were away. You're not listening to me. I told you it was in the apartment the entire fucking day. If someone delivered a parcel, the concierge would have received it by now. Second, and I repeat, the only way to receive parcels here is through the concierge. Nothing else. No frontports, no neighbors. We're even asking about my neighbors. They have nothing to do with this. And shooting you'll be questioning the fact that the FedEx said I have a front porch when I clearly don't.
+Agent: Tabitha, I'm just doing my job. This is a standard protocol. We have to make sure that the receiver has checked all the possible places that the parcel could have been delivered. I know. But
+Customer: do your job right. You're not even trying. I've been spending my time here listening to you and the only thing you're doing so far is asking me dumb questions. Like, what kind of services is this? I just want to get what I paid for. Is that so wrong to ask?
+Agent: Please calm down, Tabitha. I'm here to help you. Then help me. And for God's sake, do it well. Jesus Christ. Okay. Tabitha, I'm sorry that this happened to you. But... Oh, yes, I bet you are. Okay. For us to resolve this, I will send you an email. Please reply to that email to confirm and writing that you did not receive the parcel. After that, I'm going to... I'm already
+Customer: talking to you. What do you need me to email you for? I'm, I'm, I'm, I'm telling you right now. I did not receive my parcel. So do something about it now. It's, it's not that simple, Tabitha. You have
+Agent: to confirm and writing because that's what we're going to show FedEx so they can begin the investigation. So, you know, this is necessary to prove that we are not making this all up. Once the claim is filed, we will investigate and depending on the investigation, it will take seven, around seven business days and then we can refund or replace or find your missing parcel. So you can just file a dispute
+Customer: and get my money back. You know that I'm being nice right now, right? I am contacting you first. When I just have found my bank and mark you as fraud in an instant. You know that, right?
+Agent: I wouldn't recommend that. As that might poorly reflect on your credit score, especially that it shows delivered, you know. So the best option I can recommend is to let us file a claim on your
+Customer: behalf. That's what I read. You know what? With the ridiculousness of the situation, I, I can't even bring myself to be mad anymore. Like, what is the point anyway? You basically have the emotional intelligence of a peanut. So I envy you. That's for sure. Okay. So, how would you like to proceed? Well, it's not like I have a choice. Take care of it. Deal with that X. I didn't pay you
+Agent: to make me file the claim myself. So. Okay. So after you confirm through email that she did not receive her parcel, I will file a PDNR for you. What? PDNR. It means parcel delivered not received and it will take, it will take five to seven business days. Okay. What happens if the parcel
+Customer: isn't found? Is the replacement available in your warehouse? I need to replace them for that. I
+Agent: want to refund. Well, since this is a dropship item, we don't have the item in stock in our warehouse. So I would first have to check with the dropship team for its availability. But yes, I will take note of that. What's the dropship? It means that the item is in another warehouse and we don't have the inventory for it. So we will first coordinate with a supplier. You know what? You are
+Customer: making my head spin. So let me get this straight. Seven business days for the investigation. And if not found, it should probably be case. 99% of the time, you can check with a team if it's available. And then what? Another seven days to deliver the replacement? Yes. Correct. Well, I try to be nice to you guys, but it seems like you left me no other choice. I will file a dispute and I will never shop from your site again. As much as I would like to help you,
+Agent: this is the best I can do for you. I have to follow the company policy. As I said, we can issue a replacement, but we first have to file a claim. And that will take five to seven business days. If that is too long for you to wait, which I understand, I suggest that you place another order with a different shipping address while the investigation is ongoing. And we will just refund you for the first parcel, but we first have to wait for the claim.
+Customer: Blah blah blah. Just stop. Okay. Just stop. I don't care anymore. I hope your company goes bankrupt and the no company will ever hire you again. Your attitude has been pretty disgusting. Condescending the moment you picked up a phone and I cannot, cannot for the life of me, imagine an employer who would want to hire you for that attitude. Continue living your miserable life. I'm just going to go ahead and file that dispute. Bye bye.
+======================================================================"
+CALL_004,2024-07-15,15:45:00,03:15,195,Candice,AGT-1004,Joan Williams,CUST-8003,Billing Dispute,General Inquiry,transaction_dispute,transcript_004.txt,CALL_004.mp3,English,Inbound,Billing Support,10,No,"CALL TRANSCRIPT
+======================================================================
+Customer: Hi, thank you for calling PowerUpCompany. This is Candice. How may I help you?
+Agent: Hi Candice. So I am calling because you guys overcharged me. My subscription to you guys is supposed to be a flat rate $30 per month. But for some reason, I am seeing $33 on my paper bill for the month of July. So I don't know what's going on. I would really appreciate an explanation on this.
+Customer: Sure, I'll be happy to pull up your account now and check the billing details for you. Can I have your account number together with your first and last name? Sure, it's 12345 and my full name is Joan Williams. Thank you, Joan. Just give me a few seconds to pull up your account. It was for the month of July this year, right? July 2020? That's right. Okay, let me see that. Okay, I have your account pulled up now and I'm only seeing a $30 charge for the month of July this year. Could you check your bill and review the amount?
+Agent: No, that can't be right. I am literally holding my bill right now and it says July and it says $33 in big, bald letters. So maybe the charge was moved to June or August? I don't know. All I know is that you're overcharging me and it's written on my paper bill. Yes, Joan, I also checked
+Customer: your other months charges this year from January to July 2020 and all of these months, you were only charged $30. Let me just check further though, your last year. Oh, although I am seeing a $33 charge here, but this was way back last year on July 2019. Would you mind checking the year of the billing paper you're holding right now?
+Agent: Oh, oh my god, Candice, I'm so so sorry to have wasted your time. I really thought this was a recent bill. No, don't worry about it, Joan, you're fine. This bill was literally on my table this morning. I must have dropped it when I was throwing garbage this morning, so embarrassing, my bad.
+Customer: Oh, no problem. It happens, I mean, it happens to all of us, you know.
+Agent: I know right. Anyway, Candice, I won't waste any more of your time and thank you so much for your
+Customer: patience. You're welcome, Joan. Is there anything else that I can help you with today, maybe?
+Agent: No, that's all Candice. I won't waste any more of your time. Have a good one.
+Customer: Have a good one, Joan. Thank you for calling power up. Bye. Bye, Candice.
+======================================================================"
+CALL_005,2024-07-16,09:15:00,03:42,222,Vikram,AGT-2001,Amit Sharma,CUST-5001,Loan EMI Inquiry,Loans,emi_inquiry,transcript_005.txt,N/A,English,Inbound,Loans & EMI,20,Yes,"CALL TRANSCRIPT
+======================================================================
+Agent: Thank you for calling Horizon Bank customer support. My name is Vikram. How may I assist you today?
+Customer: Hi Vikram, this is Amit Sharma. I have a personal loan with your bank and I wanted to check on my upcoming EMI. My loan account number is LN-2024-78432.
+Agent: Thank you, Mr. Sharma. Let me pull up your loan account. Could you please verify your date of birth for security purposes?
+Customer: Sure, it is 15th March 1988.
+Agent: Thank you for the verification. I can see your personal loan account here. The loan amount was five lakh rupees with a tenure of 36 months at 10.5 percent per annum. Your next EMI of Rs 16,133 is due on the 5th of next month.
+Customer: Okay, and how much is the outstanding balance right now? I am thinking of making a partial prepayment.
+Agent: Certainly, Mr. Sharma. As of today, your outstanding principal balance is Rs 3,42,560. If you are planning a partial prepayment, there is a prepayment charge of 2 percent on the amount being prepaid if it is done within the first 12 months. Since your loan started in January this year, the charge would still apply.
+Customer: Right, so if I prepay say one lakh rupees, how much would be the charge?
+Agent: The prepayment charge would be Rs 2,000 which is 2 percent of one lakh. After the prepayment, your EMI would be recalculated and reduced. Would you like me to simulate that for you?
+Customer: Yes, please. That would be helpful.
+Agent: If you prepay one lakh rupees, the outstanding would come down to approximately Rs 2,42,560. Your new EMI would reduce from Rs 16,133 to around Rs 11,400 approximately, keeping the same tenure. Alternatively, you could keep the EMI the same and reduce the tenure by about 8 months.
+Customer: I think I would prefer reducing the EMI amount. How do I go about making this prepayment?
+Agent: You can do it through our net banking portal under the loans section, or through the Horizon Bank mobile app. You can also visit your home branch and make the payment through a cheque or demand draft. The prepayment request will be processed within 2 to 3 working days.
+Customer: I will probably do it through the app. Is there anything else I need to know?
+Agent: Just make sure you have sufficient balance in your linked savings account before initiating the prepayment. Also, the EMI for the current month should be paid first before any prepayment is applied. Is there anything else I can help you with?
+Customer: No, that covers everything. Thank you for your help, Vikram.
+Agent: You are welcome, Mr. Sharma. Thank you for calling Horizon Bank. Have a great day. Goodbye.
+Customer: Goodbye.
+======================================================================"
+CALL_006,2024-07-16,10:05:00,04:15,255,Neha,AGT-2002,Sunita Verma,CUST-5002,Card Blocking,Cards,card_blocking,transcript_006.txt,N/A,English,Inbound,Card Services,15,Yes,"CALL TRANSCRIPT
+======================================================================
+Agent: Thank you for calling Horizon Bank. My name is Neha. How may I help you today?
+Customer: Neha, I need help immediately. I think I lost my debit card. I was at the mall about an hour ago and I cannot find it in my purse. I have checked everywhere. I am really worried someone might use it.
+Agent: I understand your concern, Mrs. Verma, and I want to assure you that we will take care of this right away. Let me first verify your identity. Could you please provide your account number or registered mobile number?
+Customer: My registered mobile number is 98765-43210. My name is Sunita Verma.
+Agent: Thank you. I am sending a one-time password to your registered mobile number. Could you please share the OTP for verification?
+Customer: Yes, I got it. The OTP is 4521.
+Agent: Thank you for verifying. I can see your account. I will now proceed to hot-list your debit card immediately so that no unauthorized transactions can take place. Could you please confirm the last four digits of the card you want to block?
+Customer: It is 7890. Please hurry, Neha.
+Agent: I have already initiated the block. Your card ending in 7890 is now blocked and no further transactions will be processed. I can also confirm that there have been no unauthorized transactions on your card since your last known usage. Would you like me to check your recent transactions?
+Customer: Yes, please. I used it at a grocery store this morning around 10 AM. I want to make sure nothing happened after that.
+Agent: I can see your last transaction was at Big Bazaar for Rs 1,250 at 10:15 AM. There are no transactions after that, so you are completely safe. No need to worry, Mrs. Verma.
+Customer: Oh, thank god. That is a relief. Now how do I get a new card?
+Agent: I can raise a replacement card request for you right now. The new card will be dispatched within 5 to 7 working days and delivered to your registered address. There is a replacement fee of Rs 200 plus GST which will be debited from your account. Would you like me to proceed?
+Customer: Yes, please go ahead. I need the card urgently though. Is there any way to get it faster?
+Agent: I understand. Unfortunately, the standard delivery timeline is 5 to 7 working days. However, if you visit your home branch with your ID proof, they can issue an instant debit card on the spot. That might be a quicker option for you.
+Customer: That is a good idea. Which branch should I visit?
+Agent: Your home branch is the MG Road branch. You just need to carry your Aadhaar card or PAN card and your passbook. They will verify your identity and issue the card immediately. Would you still like me to place the replacement order as well, just in case?
+Customer: No, I will go to the branch tomorrow morning. But thank you for the information, Neha. You have been very helpful.
+Agent: You are most welcome, Mrs. Verma. I am glad I could help. Is there anything else you need assistance with?
+Customer: No, that is all. Thank you again and goodbye.
+Agent: Thank you for calling Horizon Bank. Please do visit the branch at your earliest convenience. Take care. Goodbye.
+======================================================================"
+CALL_007,2024-07-16,11:30:00,05:50,350,Rajesh,AGT-2003,Deepak Mehta,CUST-5003,Fraud Transaction Report,Fraud,fraud_report,transcript_007.txt,N/A,English,Inbound,Fraud & Disputes,60,Yes,"CALL TRANSCRIPT
+======================================================================
+Agent: Thank you for calling Horizon Bank. My name is Rajesh. How may I assist you today?
+Customer: Rajesh, there is a fraudulent transaction on my credit card. I just got an SMS alert for a charge of Rs 45,000 that I did not make. This is absolutely unacceptable. I need this resolved immediately.
+Agent: I am sorry to hear about this, Mr. Mehta. I understand how concerning this must be. Let me help you right away. Could you please provide your credit card number or registered mobile number so I can look into this?
+Customer: My mobile number is 99887-76655 and the card ends in 3456.
+Agent: Thank you. For security verification, could you please confirm your date of birth and the CVV of your card?
+Customer: My date of birth is 22nd July 1985. The CVV is 872.
+Agent: Thank you, Mr. Mehta. I can see the transaction you are referring to. It is a charge of Rs 45,000 at an online merchant called ElectroMart International dated today at 2:35 PM. I understand you did not make this purchase.
+Customer: Absolutely not! I have never even heard of this ElectroMart. I was at my office the whole day. Someone has clearly stolen my card details and used them. I want this reversed right now and I want my card blocked.
+Agent: I completely understand, and I want to assure you that we take fraud very seriously. I am taking the following actions immediately. First, I am blocking your card ending in 3456 to prevent any further unauthorized use. Second, I am raising a dispute for this transaction under our fraud protection guarantee. Could you confirm that you have your card in your possession right now?
+Customer: Yes, I have the physical card right here with me. So how did someone use it online? This is a security breach in your systems, Rajesh. I am very unhappy about this.
+Agent: I understand your frustration, Mr. Mehta. When you have the physical card, this typically means the card details may have been compromised through a phishing attempt, a data breach at a merchant where you previously used the card, or through a skimming device. Our fraud detection system did flag this transaction, which is why you received the SMS alert promptly. The good news is that under our zero liability policy, you are fully protected against fraudulent transactions as long as you report them promptly, which you have done.
+Customer: Okay, so what happens next? When will I get my money back?
+Agent: I have raised a chargeback dispute for the Rs 45,000 transaction. The investigation will take up to 7 working days. During this period, the amount will be provisionally credited back to your account within 2 working days so you are not out of pocket while the investigation is ongoing. If the investigation confirms fraud, the credit becomes permanent.
+Customer: That is somewhat reassuring. But what about my card? I use it for everything. How do I get a replacement?
+Agent: I have already initiated the replacement for your credit card. The new card with a new number will be dispatched within 5 to 7 working days to your registered address. In the meantime, I can issue you a virtual credit card that you can use for online transactions immediately through our mobile app. Would you like me to set that up for you?
+Customer: Yes, please do that. I have some recurring payments linked to this card. What happens to those?
+Agent: Good question. Once your new card is activated, you will need to update your card details with the merchants for recurring payments. I would recommend making a list of all your recurring subscriptions and utility bills so you can update them once the new card arrives. The virtual card I am setting up will have a different number, so it will not work for existing recurring mandates.
+Customer: This is a lot of hassle, Rajesh. I have been a loyal customer for 8 years and this is how my data gets compromised.
+Agent: I truly apologize for the inconvenience, Mr. Mehta. Your loyalty means a lot to us. I am noting in the system that you would like a follow-up call once the investigation is complete. Our fraud team will also reach out if they need any additional information from you. Is there anything else I can assist you with?
+Customer: No, just make sure this gets resolved quickly. And I want to be kept in the loop throughout the investigation.
+Agent: Absolutely, Mr. Mehta. You will receive SMS updates at every stage. You can also track the dispute status through our mobile app under the cards section. Thank you for your patience and for reporting this promptly. Is there anything else?
+Customer: No, that is all for now. Goodbye.
+Agent: Thank you for calling Horizon Bank. We will resolve this for you. Goodbye.
+======================================================================"
+CALL_008,2024-07-16,12:20:00,02:55,175,Priya,AGT-2004,Meena Krishnan,CUST-5004,Account Balance Inquiry,General Inquiry,account_balance_inquiry,transcript_008.txt,N/A,English,Inbound,General Banking,25,Yes,"CALL TRANSCRIPT
+======================================================================
+Agent: Thank you for calling Horizon Bank. My name is Priya. How may I assist you today?
+Customer: Hi Priya, this is Meena Krishnan. I wanted to check my savings account balance and also request a statement for the last three months.
+Agent: Of course, Mrs. Krishnan. Could you please provide your account number for verification?
+Customer: Sure, my account number is SB-2023-55421.
+Agent: Thank you. Could you also confirm your registered mobile number or date of birth?
+Customer: My date of birth is 8th November 1975.
+Agent: Perfect, thank you. Your current savings account balance is Rs 2,87,450. Would you like me to email you the account statement?
+Customer: Yes, please. I need it for the last three months. Actually, can you also tell me how much interest I earned in the last quarter?
+Agent: Certainly. In the last quarter, your account earned a total interest of Rs 1,847. I am now sending the account statement for April to June to your registered email address meena.krishnan@email.com. You should receive it within the next 10 minutes.
+Customer: That is great. Thank you, Priya. One more thing, I recently updated my address. Can you confirm if the new address is reflecting in the system?
+Agent: Let me check that for you. I can see the address update request was submitted on the 1st of this month. The new address is Flat 302, Green Valley Apartments, Koramangala, Bangalore 560034. It has been approved and is now updated in our system.
+Customer: Perfect, that is the correct address. Thank you for confirming.
+Agent: You are welcome, Mrs. Krishnan. Is there anything else I can help you with?
+Customer: No, that covers everything. Thank you for your help.
+Agent: Thank you for calling Horizon Bank. Have a wonderful day. Goodbye.
+======================================================================"
+CALL_009,2024-07-17,09:45:00,04:05,245,Arjun,AGT-2005,Kavita Reddy,CUST-5005,Home Loan Status,Loans,loan_status_inquiry,transcript_009.txt,N/A,English,Inbound,Loans & EMI,35,Yes,"CALL TRANSCRIPT
+======================================================================
+Agent: Thank you for calling Horizon Bank. My name is Arjun. How may I assist you today?
+Customer: Hi Arjun, my name is Kavita Reddy. I applied for a home loan about two weeks ago and I wanted to check the status. My application reference number is HL-2024-11987.
+Agent: Thank you, Ms. Reddy. Let me look up your application. Could you please verify your date of birth?
+Customer: Sure, it is 3rd September 1990.
+Agent: Thank you. I have your home loan application for Rs 45 lakhs for a property in Whitefield, Bangalore. Good news, Ms. Reddy, your application has been approved in principle. The loan amount of Rs 45 lakhs has been sanctioned at an interest rate of 8.7 percent per annum with a tenure of 20 years. Your monthly EMI would be approximately Rs 39,400.
+Customer: Oh, that is wonderful news! I have been waiting anxiously for this. What are the next steps?
+Agent: Congratulations, Ms. Reddy. The next steps are as follows. You will receive a sanction letter via email within the next 24 hours. You need to sign and return the sanction letter along with the following documents: original property sale agreement, latest 2 months salary slips, latest 6 months bank statements, and processed property documents including Khata and tax receipts.
+Customer: Okay, I have most of these documents ready. How long do I have to submit them?
+Agent: You need to submit the documents within 30 days of the sanction letter date. Once all documents are received and verified, our legal team will conduct a property verification which typically takes 5 to 7 working days. After that, the loan disbursement will be processed. The entire process usually takes about 2 to 3 weeks from document submission.
+Customer: That sounds reasonable. Is there anything I should be aware of regarding the processing fee?
+Agent: The processing fee of 0.5 percent of the loan amount, which is Rs 22,500, has already been deducted from your account at the time of application. This includes the legal verification charges as well. There are no hidden charges. You will also need to arrange for property insurance which is mandatory for home loans. We have tied up with our insurance partners who can offer you competitive premiums.
+Customer: Okay, I will look into the insurance. Can I make part prepayments on this loan later?
+Agent: Absolutely. You can make part prepayments after 12 months from the date of disbursement. There is no prepayment penalty for individual borrowers as per RBI guidelines. You can prepay any amount through net banking or at your branch. Each prepayment will reduce either your EMI or the remaining tenure, whichever you prefer.
+Customer: That is good to know. Thank you for all the information, Arjun. You have been very thorough.
+Agent: Thank you, Ms. Reddy. We are excited to support your home purchase. Please do not hesitate to call us if you have any questions during the documentation process. Is there anything else I can help with?
+Customer: No, that is all for now. Looking forward to receiving the sanction letter. Goodbye.
+Agent: Thank you for choosing Horizon Bank, Ms. Reddy. Have a great day. Goodbye.
+======================================================================"
+CALL_010,2024-07-17,10:30:00,05:10,310,Sneha,AGT-2006,Ravi Kapoor,CUST-5006,FD Interest Rates & Renewal,Deposits,fd_interest_inquiry,transcript_010.txt,N/A,English,Inbound,Deposits & Investments,40,Yes,"CALL TRANSCRIPT
+======================================================================
+Agent: Thank you for calling Horizon Bank. My name is Sneha. How may I help you today?
+Customer: Sneha, I have been trying to log into my net banking for the past three days and it keeps saying invalid credentials. I know my username and password are correct because I have been using the same ones for two years. This is extremely frustrating. I have important payments to make.
+Agent: I understand your frustration, Mr. Kapoor. Let me help you resolve this quickly. Could you please share your customer ID or account number?
+Customer: My customer ID is CUST-887766 and my account number is SB-2020-43210.
+Agent: Thank you. For verification, could you please confirm your registered email address?
+Customer: It is ravi.kapoor@email.com. I have been a customer for over 10 years and I have never faced this kind of issue.
+Agent: I appreciate your patience, Mr. Kapoor. I can see your account. Let me check what might be causing the login issue. I notice that your net banking access was temporarily locked after multiple failed login attempts. This is a security measure to protect your account. Can you recall if you might have entered the password incorrectly a few times?
+Customer: Well, I might have tried a couple of times on the first day when it did not work. But my password is correct. I have it saved in my password manager. Could someone have changed my password?
+Agent: No, your password has not been changed from our end. The most common reason for this issue is that the password might have expired. Our security policy requires password changes every 90 days, and I can see that your password was last changed 92 days ago. It has likely expired, which is why you are getting the invalid credentials message.
+Customer: Oh, I see. But I never received any email about the password expiry. You people should send reminders before the password expires, not after.
+Agent: You raise a valid point, Mr. Kapoor. We do send email reminders at 80 days and 87 days. I can check if those emails were delivered. In the meantime, let me help you reset your password right now. I am sending a password reset link to your registered email address. Could you please check your inbox?
+Customer: Let me check. Yes, I see the email. But there are also the reminder emails you mentioned. They went to my spam folder. So technically you did send them, but my email provider filtered them out.
+Agent: I understand. I would recommend adding our domain to your email safe senders list to prevent this in the future. Now, please click on the reset link in the email. It will take you to a page where you can set a new password. The new password should be at least 8 characters with a mix of uppercase, lowercase, numbers, and special characters.
+Customer: Okay, I clicked the link. It is asking me to enter my customer ID and then set a new password. Let me do that.
+Agent: Take your time. Once you have set the new password, try logging in. If you face any issues, I am here to help.
+Customer: Done. I set the new password. Let me try logging in now. Okay, it is asking me to set up two-factor authentication. I thought I already had that.
+Agent: Since your account was locked, the system is asking you to re-verify your 2FA setup. You can choose between OTP-based authentication or an authenticator app. I would recommend the authenticator app as it is more convenient and secure.
+Customer: Fine, I will set it up with the app. Give me a moment. Okay, it is done. I am logged in now. Finally. This took way too long.
+Agent: I am glad it is working now, Mr. Kapoor. I sincerely apologize for the inconvenience. To prevent this from happening again, please make a note to change your password every 90 days. You can also check your spam folder periodically for any bank communications. Is there anything else I can help you with?
+Customer: No, that is all. Thank you, Sneha. I appreciate your help even though the process was frustrating.
+Agent: Thank you for your understanding, Mr. Kapoor. Have a good day. Goodbye.
+======================================================================"
+CALL_011,2024-07-17,11:15:00,03:35,215,Vikram,AGT-2001,Harish Joshi,CUST-5007,Net Banking Issue,Digital Banking,net_banking_issue,transcript_011.txt,N/A,English,Inbound,Digital Banking,50,Yes,"CALL TRANSCRIPT
+======================================================================
+Agent: Thank you for calling Horizon Bank. My name is Vikram. How may I assist you today?
+Customer: Hello Vikram, I am Harish Joshi. I have some surplus funds and I am looking to open a fixed deposit. Could you tell me the current interest rates for different tenures?
+Agent: Of course, Mr. Joshi. I would be happy to share our current FD rates. For general citizens, the rates are as follows. For 7 to 14 days, it is 3.5 percent. For 15 to 45 days, 4 percent. For 46 to 90 days, 4.5 percent. For 3 to 6 months, 5.5 percent. For 6 to 9 months, 6 percent. For 1 year, 6.5 percent. For 1 to 2 years, 7 percent. And for 2 to 5 years, 7.1 percent.
+Customer: What about senior citizen rates? I am 63 years old.
+Agent: Excellent, Mr. Joshi. As a senior citizen, you are eligible for an additional 0.5 percent on all tenures. So for a 1-year FD, you would get 7 percent, and for 2 to 5 years, you would get 7.6 percent. These are some of the most competitive rates in the market right now.
+Customer: That sounds good. I am planning to deposit around 15 lakh rupees. For a 2-year tenure at 7.6 percent, what would be the maturity amount?
+Agent: Let me calculate that for you. For a principal of Rs 15 lakhs at 7.6 percent per annum compounded quarterly for 2 years, the maturity amount would be approximately Rs 17,43,500. The interest earned would be approximately Rs 2,43,500.
+Customer: That is a decent return. Can I break the FD prematurely if I need the money?
+Agent: Yes, premature withdrawal is allowed. However, there is a penalty of 1 percent on the applicable interest rate for the period the deposit remained with the bank. For example, if you break a 2-year FD after 6 months, you would get interest at the 6-month rate minus 1 percent penalty. I would recommend planning your liquidity needs before choosing the tenure.
+Customer: Is there a loan facility against the FD?
+Agent: Yes, you can avail a loan against your FD up to 90 percent of the deposit amount. The interest rate on the loan would be 1 percent above your FD rate. So in your case, it would be 8.6 percent. This is a good option if you need funds temporarily without breaking the FD. The processing is quick and there are no additional charges.
+Customer: That is useful to know. I think I will go with the 2-year FD. Can I open it online?
+Agent: Absolutely, Mr. Joshi. You can open the FD through our net banking portal or the mobile app. You just need to log in, go to the deposits section, select new fixed deposit, enter the amount, choose the tenure, and confirm. The FD will be opened instantly and the certificate will be available for download in your account. Would you like me to guide you through the process?
+Customer: No, I think I can manage that. Thank you for all the information, Vikram.
+Agent: You are welcome, Mr. Joshi. If you have any questions while opening the FD online, please feel free to call us back. Thank you for choosing Horizon Bank. Have a great day.
+======================================================================"
+CALL_012,2024-07-17,14:00:00,04:38,278,Neha,AGT-2002,Anil Deshmukh,CUST-5008,KYC Update,Compliance,kyc_update,transcript_012.txt,N/A,English,Inbound,KYC & Compliance,30,Yes,"CALL TRANSCRIPT
+======================================================================
+Agent: Thank you for calling Horizon Bank. My name is Neha. How may I help you today?
+Customer: Neha, I made a payment of Rs 25,000 through UPI to a vendor yesterday and the money has been debited from my account but the vendor says they have not received it. My account number is SB-2022-67890. This is the third time this has happened to me in the last two months.
+Agent: I am sorry to hear about this recurring issue, Mr. Deshmukh. Let me look into this immediately. Could you confirm your UPI ID and the date and time of the transaction?
+Customer: My UPI ID is anil.deshmukh@hbl. The payment was made yesterday at around 3:45 PM to the UPI ID vendor.stores@paytm.
+Agent: Thank you. For verification, could you please confirm the last 4 digits of your account number?
+Customer: It ends in 7890.
+Agent: I can see the transaction in our system. The amount of Rs 25,000 was debited from your account on the 15th at 3:45 PM and the UPI transaction reference number is 432156789012. Let me check the status of this transaction on the NPCI network. Please bear with me for a moment.
+Customer: Please hurry. The vendor is threatening to cancel my order if the payment is not confirmed by today.
+Agent: I understand the urgency, Mr. Deshmukh. I have checked the NPCI transaction status. The transaction shows as successful from our bank's end. The money has been credited to the beneficiary bank. However, the beneficiary bank may not have credited it to the vendor's account yet. This sometimes happens when there is a delay at the receiving bank's end. Let me check which bank the vendor's UPI ID is mapped to.
+Customer: It is a Paytm wallet. So what do I do now? My money is stuck somewhere in the middle.
+Agent: I can see that the receiving bank has acknowledged the credit. This means the money has reached the Paytm system. The issue might be that the vendor has not checked their payment notifications. I can share the UPI transaction reference number with you, and you can provide it to the vendor so they can trace the payment on their end.
+Customer: I already sent them the reference number but they say they cannot find it. This is ridiculous.
+Agent: I understand your frustration, Mr. Deshmukh. Let me try another approach. I can raise a UPI complaint through our bank's dispute resolution system. This will trigger a formal inquiry with NPCI and the receiving bank. The turnaround time for UPI disputes is 5 to 7 working days. However, there is another option. Since the transaction is successful from our end, I would recommend contacting Paytm customer support with the transaction reference number. They should be able to locate the payment in their system and credit it to the vendor.
+Customer: But the vendor is the one who should be doing this, not me. Why am I running around? I made the payment, my money is gone, and the vendor has not received it. This is your bank's problem, not mine.
+Agent: I completely understand your position, Mr. Deshmukh, and I agree this is not an ideal situation. Let me do this. I will raise the UPI dispute on your behalf right now. I will also send you an email with the complete transaction details including the NPCI reference that you can share with both the vendor and Paytm. This should help expedite the resolution. Additionally, I am escalating this to our technical team to understand why you are facing repeated UPI issues. They will review your UPI transaction history and reach out to you if needed.
+Customer: Fine, do whatever you need to do. I just want this resolved. If the vendor cancels my order because of this, I will hold the bank responsible.
+Agent: I will make sure this gets the highest priority, Mr. Deshmukh. You will receive the dispute reference number via SMS within the next 15 minutes. Is there anything else I can help you with?
+Customer: No. Just fix this problem permanently. Goodbye.
+Agent: I understand. We will work on resolving this. Thank you for calling Horizon Bank. Goodbye.
+======================================================================"
+CALL_013,2024-07-18,09:30:00,04:20,260,Arjun,AGT-2005,Suresh Nair,CUST-5009,NEFT Payment Failure,Transactions,payment_failure,transcript_013.txt,N/A,English,Inbound,Transactions & Transfers,55,Yes,"CALL TRANSCRIPT
+======================================================================
+Agent: Thank you for calling Horizon Bank. My name is Arjun. How may I assist you today?
+Customer: Hi Arjun, this is Suresh Nair. I have a car loan with your bank and I want to close it completely. I recently received a bonus at work and I want to use that to clear my loan. My loan account number is HL-2022-33445.
+Agent: That is great news, Mr. Nair. I would be happy to help you with the loan closure. Could you please verify your date of birth for security purposes?
+Customer: Sure, 12th June 1979.
+Agent: Thank you. I can see your car loan here. The original loan amount was Rs 8 lakhs for a Maruti Suzuki Baleno with a tenure of 60 months at 9.2 percent interest. You have been paying EMI of Rs 16,670 regularly. Your current outstanding principal is Rs 3,45,200 and the foreclosure amount including any applicable charges would be approximately Rs 3,47,800.
+Customer: Why is the foreclosure amount higher than the outstanding principal? What are these additional charges?
+Agent: Good question, Mr. Nair. The difference of approximately Rs 2,600 includes the prepayment penalty of 3 percent on the principal since your loan is less than 12 months from the last prepayment, plus any accrued interest up to the date of closure. However, I notice that your loan started in January 2022, so it has been more than 24 months. Let me recalculate. Since the loan is over 24 months old, the prepayment penalty of 3 percent does not apply as per RBI guidelines for individual borrowers. The foreclosure amount would just be the outstanding principal plus accrued interest, which would be approximately Rs 3,46,100.
+Customer: Oh, that is much better. How do I make the payment?
+Agent: You can make the foreclosure payment through net banking, the mobile app, or at your home branch. If you are making the payment online, the process is straightforward. Go to the loans section, select your car loan, click on prepay or close loan, enter the amount, and confirm. Once the payment is processed, the loan will be marked as closed within 2 to 3 working days.
+Customer: And after closure, what documents do I get?
+Agent: Once the loan is fully closed, we will send you the following documents. A loan closure letter confirming zero outstanding, the original loan agreement with a closed stamp, a no-dues certificate or NOC, and an updated hypothecation removal form that you will need to submit to the RTO to get the hypothecation removed from your RC book. These documents will be dispatched to your registered address within 7 to 10 working days after closure.
+Customer: How long does the RTO hypothecation removal take?
+Agent: The RTO process typically takes 15 to 30 working days depending on your local RTO. You need to submit the NOC, the original RC book, a copy of your insurance, and a completed form to the RTO. We also offer an RTO assistance service where our partner will handle the entire process for you for a nominal fee of Rs 1,500. Would you be interested in that?
+Customer: No, I will handle the RTO process myself. Is there anything else I need to do before making the foreclosure payment?
+Agent: Just ensure that there are no pending EMI payments. Your next EMI of Rs 16,670 is due on the 5th of next month. If you are closing the loan before that date, you can include the upcoming EMI amount in the foreclosure payment or the system will automatically adjust. I would recommend making the foreclosure payment a day or two before the EMI date to avoid any confusion.
+Customer: That makes sense. I will make the payment next week. Thank you for the detailed information, Arjun.
+Agent: You are welcome, Mr. Nair. Congratulations on clearing your loan. Is there anything else I can help with?
+Customer: No, that is all. Goodbye.
+Agent: Thank you for calling Horizon Bank. Have a wonderful day. Goodbye.
+======================================================================"
+CALL_014,2024-07-18,10:15:00,03:20,200,Priya,AGT-2004,Pooja Agarwal,CUST-5010,Cheque Book Request,General Inquiry,cheque_book_request,transcript_014.txt,N/A,English,Inbound,General Banking,15,Yes,"CALL TRANSCRIPT
+======================================================================
+Agent: Thank you for calling Horizon Bank. My name is Priya. How may I assist you today?
+Customer: Hi Priya, I am Pooja Agarwal. I received an email and SMS from the bank saying my KYC needs to be updated. I wanted to understand what documents I need to submit and how. My customer ID is CUST-554433.
+Agent: Thank you, Ms. Agarwal. Let me check your KYC status. Could you please confirm your date of birth?
+Customer: It is 20th February 1993.
+Agent: Thank you. I can see that your KYC is due for an update as per RBI guidelines. Your current KYC was last updated in 2021 and needs to be refreshed. You need to submit one proof of identity and one proof of address. For proof of identity, you can submit your Aadhaar card, PAN card, passport, or voter ID. For proof of address, you can submit your Aadhaar card, utility bill not older than 3 months, bank statement, or rent agreement.
+Customer: I have my Aadhaar card and a recent electricity bill. Can I submit both?
+Agent: Yes, the Aadhaar card can serve as both proof of identity and proof of address since it has both your photo and your address. Along with the documents, we also need a recent passport-size photograph. You can submit everything online through our mobile app or net banking portal. Just go to the KYC section, upload clear photos or scanned copies of the documents, and submit.
+Customer: Is there a deadline for this? The email said something about account freeze.
+Agent: You currently have 30 days from the date of the notification to complete your KYC update. If the KYC is not updated within this period, the account operations will be restricted. This means you will not be able to make outward transactions, but you can still receive credits. Once you submit the documents, the verification takes 3 to 5 working days. I would recommend doing it as soon as possible to avoid any inconvenience.
+Customer: Okay, I will do it today through the app. Do I need to do anything else?
+Agent: Just make sure the document images are clear and all four corners are visible. Blurry or incomplete uploads may be rejected, which would require you to resubmit. Also, please ensure that the address on your Aadhaar matches your current address. If there is a mismatch, you would need to submit a separate address proof like a utility bill.
+Customer: My Aadhaar address is the same as my current address, so that should not be an issue. Thank you for the clear instructions, Priya.
+Agent: You are welcome, Ms. Agarwal. Is there anything else I can help you with?
+Customer: No, that is all. Goodbye.
+Agent: Thank you for calling Horizon Bank. Have a great day. Goodbye.
+======================================================================"
+CALL_015,2024-07-18,11:00:00,02:10,130,Rajesh,AGT-2003,Lakshmi Iyer,CUST-5011,Loan Prepayment,Loans,loan_prepayment,transcript_015.txt,N/A,English,Inbound,Loans & EMI,20,Yes,"CALL TRANSCRIPT
+======================================================================
+Agent: Thank you for calling Horizon Bank. My name is Rajesh. How may I assist you today?
+Customer: Hi Rajesh, this is Lakshmi Iyer. I need to request a new cheque book. My account number is SB-2019-11223.
+Agent: Of course, Mrs. Iyer. I would be happy to help you with that. Could you please confirm your date of birth for verification?
+Customer: Sure, 5th January 1968.
+Agent: Thank you. I can see your savings account. How many cheque leaves would you like in your new cheque book? We offer cheque books with 25 and 50 leaves.
+Customer: 25 leaves should be sufficient. How long will it take to deliver?
+Agent: The cheque book will be dispatched within 3 to 5 working days and delivered to your registered address by speed post. You will receive an SMS once it is dispatched with the tracking number. Is there a particular reason you are requesting a new cheque book? Are you running low on leaves?
+Customer: Yes, I only have about 4 leaves left and I have some cheque payments coming up for my son's school fees and insurance premium.
+Agent: I understand. I would also like to let you know that for regular payments like school fees and insurance premiums, you can set up standing instructions or use NEFT and RTGS through net banking. This would save you the hassle of writing cheques each time and is also faster.
+Customer: That is a good suggestion. I will look into that. For now, please proceed with the cheque book request.
+Agent: Done, Mrs. Iyer. Your cheque book request has been placed. The request reference number is CHQ-887766. There is no charge for this as you have a premium savings account with us. Is there anything else I can help you with?
+Customer: No, that is all. Thank you, Rajesh.
+Agent: You are welcome, Mrs. Iyer. Thank you for calling Horizon Bank. Have a wonderful day. Goodbye.
+======================================================================"
+CALL_016,2024-07-18,14:30:00,06:15,375,Sneha,AGT-2006,Mahesh Patel,CUST-5012,Credit Card Bill Dispute,Cards,credit_card_dispute,transcript_016.txt,N/A,English,Inbound,Card Services,90,Yes,"CALL TRANSCRIPT
+======================================================================
+Agent: Thank you for calling Horizon Bank. My name is Sneha. How may I assist you today?
+Customer: I am absolutely furious right now. I have been charged Rs 8,500 on my credit card for a purchase I never made. And to make things worse, when I tried to raise a dispute on the app, it said I need to call the bank. I have been on hold for 20 minutes before getting through to you. This is unacceptable.
+Agent: I sincerely apologize for the long wait time and for the distress this has caused you, Mr. Patel. I understand how frustrating this must be, especially after already trying to resolve it through the app. Let me help you right away. Could you please provide your credit card number or registered mobile number?
+Customer: Card ends in 5678. Mobile is 99001-22334.
+Agent: Thank you. For verification, could you please confirm the CVV and your billing address?
+Customer: CVV is 445. Billing address is 14, Shanti Nagar, Ahmedabad.
+Agent: Thank you, Mr. Patel. I can see the transaction you are referring to. It is a charge of Rs 8,500 at a merchant called TravGo Booking dated the 10th of this month. Can you confirm you did not make this booking?
+Customer: I have never even heard of TravGo Booking. I was at home that entire week. I have not booked any travel. My wife and I did not go anywhere. This is clearly a fraud or an error on your bank's part. I want this reversed immediately and I want to know how my card details were compromised.
+Agent: I completely understand your anger, Mr. Patel, and I want to assure you we are taking this very seriously. Let me first block your current card to prevent any further misuse. I am doing that right now. Your card ending in 5678 is now blocked. Now, regarding the dispute, I am raising a chargeback for the Rs 8,500 transaction under our fraud protection policy. The amount will be provisionally credited to your account within 2 working days while the investigation proceeds.
+Customer: Provisionally? What does that mean? It should be permanently reversed since I did not make the purchase.
+Agent: I understand your concern. Provisional credit means the amount will be credited to your account temporarily while the investigation is ongoing. If the investigation confirms that this is indeed an unauthorized transaction, the credit becomes permanent. This is standard process followed by all banks. The investigation typically takes 7 to 10 working days. In 95 percent of cases like this, the dispute is resolved in the customer's favor.
+Customer: Ninety-five percent is not a hundred percent, Sneha. I want a guarantee that my money will be returned. I have been a premium credit card holder for 5 years and I pay my bills on time every single month. This is how you treat your loyal customers?
+Agent: Mr. Patel, I hear you and I completely understand. Your loyalty to Horizon Bank is truly valued. Let me also set up a replacement card for you with enhanced security features. Additionally, I am going to escalate this case to our senior fraud investigation team and mark it as priority. You will receive a call from them within 48 hours. I am also noting in the system that you have requested a personal follow-up, and I will make sure you are kept informed at every stage.
+Customer: Fine. But I also want you to tell me how this happened. Was there a data breach?
+Agent: Our preliminary analysis shows that the transaction was made online, which means your card number, expiry date, and CVV were used. This could have happened through various means such as a phishing email, a compromised website where you previously used your card, or a data breach at a merchant. Our fraud team will investigate the exact source. In the meantime, I strongly recommend changing your online banking passwords and monitoring your other bank accounts for any suspicious activity.
+Customer: This is a nightmare. I trusted your bank with my financial data and this happens. I am seriously considering closing this card once this is resolved.
+Agent: I truly understand your frustration, Mr. Patel, and I want you to know that we are doing everything in our power to resolve this and prevent it from happening again. If you decide to keep the card, I can also enroll you in our advanced fraud alert service which sends instant push notifications for every transaction above Rs 1,000, and you can approve or decline transactions in real-time.
+Customer: That should have been enabled by default. Why was it not already active on my card?
+Agent: You make a fair point, and I apologize for that oversight. I am enabling it right now at no additional cost. You will receive a notification to download and activate the secure transaction app. Is there anything else I can do for you today, Mr. Patel?
+Customer: No. Just make sure the fraud team calls me. And I want this resolved within a week, not ten working days.
+Agent: I will personally ensure the team prioritizes your case and reaches out to you within 48 hours. Thank you for your patience, Mr. Patel. We will make this right.
+Customer: Goodbye.
+Agent: Thank you for calling Horizon Bank. Goodbye.
+======================================================================"
+CALL_017,2024-07-19,09:00:00,04:45,285,Vikram,AGT-2001,Geeta Sharma,CUST-5013,Health Insurance Claim,Insurance,insurance_claim,transcript_017.txt,N/A,English,Inbound,Insurance,35,Yes,"CALL TRANSCRIPT
+======================================================================
+Agent: Thank you for calling Horizon Bank. My name is Vikram. How may I assist you today?
+Customer: Vikram, I am Geeta Sharma. I have a health insurance policy through your bank and I filed a claim three weeks ago for a hospitalization in June. I have not received any update yet and I am getting very anxious. My claim number is HI-2024-44321.
+Agent: I understand your concern, Mrs. Sharma. Waiting for an insurance claim update can be stressful. Let me look into this right away. Could you please confirm your date of birth?
+Customer: It is 14th August 1972.
+Agent: Thank you. I can see your health insurance policy. It is our Horizon Health Plus plan with a sum insured of Rs 5 lakhs. Let me check the status of your claim. The claim was filed on the 25th of last month for a hospitalization at Apollo Hospitals. The claim amount is Rs 1,85,000. Let me see what the current status is.
+Customer: Yes, I was hospitalized for a gallbladder surgery. I submitted all the documents including the discharge summary, bills, and receipts within the first week. The hospital also sent their documents directly.
+Agent: I can see that all your documents have been received and the claim is currently under review by our claims assessment team. The status shows that the medical reviewer has requested an additional document. It appears that the detailed surgical report from the operating surgeon is needed to complete the assessment. This request was sent to you on the 3rd of this month via email.
+Customer: What email? I did not receive any email about additional documents. Let me check my spam folder. No, there is nothing there either. This is very irresponsible. I have been waiting thinking everything is fine and now you are telling me they are waiting for a document I was never informed about.
+Agent: I sincerely apologize, Mrs. Sharma. This should not have happened. Let me check the email address on file. The email was sent to geeta.sharma@email.com. Is this the correct email address?
+Customer: No, I changed my email to geeta.sharma72@gmail.com about two months ago. I updated it on the bank's app but I guess it was not updated for the insurance portal.
+Agent: That explains it. The insurance system still has your old email address. I am updating it right now to your new email. Now, regarding the additional document, I will immediately contact the claims team and inform them that the email was not received. I will also send the request to your new email address right now. The document you need is the operating surgeon's detailed report which should include the procedure performed, the surgical findings, and the post-operative diagnosis. You can get this from Apollo Hospitals.
+Customer: Okay, I can get that from the hospital. But this delay has already caused me a lot of stress. Is there any way to expedite the claim once I submit this document?
+Agent: Absolutely, Mrs. Sharma. I am marking your claim as a priority case. Once the surgical report is received, the claims team will process it within 3 working days instead of the usual 7 to 10 days. I am also requesting the claims manager to personally review your case given the communication gap that occurred. You should receive the reimbursement directly to your registered bank account within 5 working days of the claim being approved.
+Customer: That is somewhat reassuring. But I want to make sure this does not happen again. Can you ensure that all my future communications go to my new email address?
+Agent: I have updated your email address across all our systems including banking, insurance, and credit cards. You should receive a confirmation SMS and email shortly. Is there anything else I can help you with, Mrs. Sharma?
+Customer: No, that is all. I will get the surgical report from the hospital and submit it. Thank you, Vikram.
+Agent: Thank you, Mrs. Sharma. I apologize again for the inconvenience. Please do not hesitate to call if you need any further assistance. Goodbye.
+======================================================================"
+CALL_018,2024-07-19,10:45:00,07:30,450,Neha,AGT-2002,Rakesh Gupta,CUST-5014,Complaint Escalation,Complaint,complaint_escalation,transcript_018.txt,N/A,English,Inbound,Escalations,75,Yes,"CALL TRANSCRIPT
+======================================================================
+Agent: Thank you for calling Horizon Bank. My name is Neha. How may I help you today?
+Customer: I want to speak to your manager. This is the fourth time I am calling about the same issue and nobody seems to care. I am absolutely done with this bank.
+Agent: I understand you are frustrated, Mr. Gupta, and I am truly sorry for the experience you have had. I want to help resolve this for you. Before I connect you to a supervisor, could you please let me know what the issue is so I can see if I can resolve it for you right now?
+Customer: The issue is that your bank has been deducting monthly maintenance charges of Rs 500 from my salary account for the past 6 months when I was clearly told there would be no charges for the first year. I have called three times before and each time the agent promised to reverse the charges and it never happened. Rs 3,000 has been deducted and nobody gives a damn.
+Agent: Mr. Gupta, I completely understand your anger and I apologize that this has not been resolved despite your previous calls. This is unacceptable, and I want to fix this for you today. Could you please provide your account number so I can look at the complete history?
+Customer: Account number is SB-2024-99001. I opened this account in January this year at the Andheri West branch. The relationship manager, Sanjay, specifically told me there would be no charges for 12 months. I even have the account opening form where it says zero charges for the first year.
+Agent: Thank you. Let me pull up your account. I can see the salary account that was opened in January. I also see the maintenance charges of Rs 500 per month from February through July, totaling Rs 3,000. Let me check the account opening details and the fee structure that was applied. I can see here that the system has your account categorized as a regular savings account rather than a salary account. That is likely why the charges are being applied. This appears to be a classification error at the time of account opening.
+Customer: That is your bank's mistake, not mine. I submitted my company's salary letter and employment proof. Why was it not set up correctly? And why has nobody fixed this in three previous calls?
+Agent: You are absolutely right, Mr. Gupta, and I take full responsibility for this on behalf of the bank. This should have been resolved on your very first call. I can see notes from your previous interactions, and while the agents did flag the issue, it appears the reclassification request was not properly processed. I am fixing this right now. I am changing your account type from regular savings to salary account effective immediately. This will stop any future maintenance charges.
+Customer: What about my Rs 3,000? I want every single rupee back. Not next week, not in 7 working days. Today.
+Agent: I am processing the reversal of Rs 3,000 right now. Since this is a bank error, the refund will be credited to your account within 24 hours. You will receive an SMS confirmation once it is done. I am also adding an interest component of Rs 50 as a goodwill gesture for the inconvenience caused over the past 6 months.
+Customer: Fifty rupees? You think fifty rupees compensates for the time I spent calling your bank four times, the stress, and the fact that nobody bothered to follow up?
+Agent: You are right, Mr. Gupta. No amount can truly compensate for the experience you have had. What I can do is escalate this to our branch operations head and request a formal review of why your account was misclassified and why your previous requests were not processed. I will also ensure that the relationship manager, Sanjay, from your branch is made aware and follows up with you personally. Would it be okay if I arrange a call back from the branch manager tomorrow?
+Customer: Yes, I want the branch manager to call me. And I want a written apology from the bank acknowledging their mistake. I am also filing a complaint with the banking ombudsman if this is not resolved to my satisfaction.
+Agent: I completely understand your position, Mr. Gupta. I am documenting everything in your case file, including the account misclassification, the delayed resolution across four calls, and the financial impact. I am raising a formal service complaint with reference number COMP-2024-55432. You will receive a confirmation email with the complete details and the resolution steps. The branch manager will call you between 10 AM and 12 PM tomorrow. Is there a preferred time that works for you?
+Customer: Anytime after 11 AM is fine. And Neha, I want to say that you are the first person who actually seemed to understand the problem and did something about it. The previous agents were useless.
+Agent: Thank you for that, Mr. Gupta. I wish this had been resolved much sooner. I am committed to making sure you do not have to call about this again. Is there anything else I can assist you with?
+Customer: No, just make sure what you promised happens. The refund, the reclassification, the branch manager call, and the written apology. Goodbye.
+Agent: I will personally follow up on each of these, Mr. Gupta. You have my word. Thank you for your patience and for giving us the chance to make this right. Goodbye.
+======================================================================"
+CALL_019,2024-07-19,13:00:00,02:30,150,Priya,AGT-2004,Sanjay Verma,CUST-5015,Debit Card PIN Reset,Cards,pin_reset,transcript_019.txt,N/A,English,Inbound,Card Services,10,Yes,"CALL TRANSCRIPT
+======================================================================
+Agent: Thank you for calling Horizon Bank. My name is Priya. How may I assist you today?
+Customer: Hi Priya, I need to reset my debit card PIN. I forgot it and my card got blocked after entering the wrong PIN three times at the ATM.
+Agent: Of course, Mr. Verma. I can help you with that. Could you please provide your account number or customer ID?
+Customer: My customer ID is CUST-776655.
+Agent: Thank you. For verification, could you please confirm your date of birth and the last 4 digits of your debit card?
+Customer: DOB is 9th March 1982. Card ends in 2345.
+Agent: Thank you. I can see your account. I will now send an OTP to your registered mobile number 88776-54433. Please share the OTP when you receive it.
+Customer: Got it. The OTP is 7832.
+Agent: Thank you. I have verified your identity. Your debit card ending in 2345 has been temporarily blocked due to incorrect PIN attempts. I am now unblocking the card and initiating a PIN reset. You will receive a new PIN kit by post at your registered address within 5 to 7 working days. The PIN kit will contain your new 4-digit PIN in a sealed envelope.
+Customer: Is there a faster way? I need to use my card this weekend.
+Agent: Yes, you have two faster options. First, you can visit any Horizon Bank ATM with your debit card. Insert the card, select the PIN change option, and it will allow you to set a new PIN using the OTP sent to your registered mobile. Second, you can visit your home branch with your Aadhaar card and they can generate an instant PIN for you at the counter.
+Customer: The ATM option sounds convenient. Will it work even though the card is blocked?
+Agent: I have already unblocked your card in our system. It will take about 15 minutes for the unblock to reflect across all systems. After that, you can visit any ATM and use the mobile OTP-based PIN reset option. Just make sure your registered mobile number is active and with you when you visit the ATM.
+Customer: Perfect. I will go to the ATM in about an hour. Thank you, Priya.
+Agent: You are welcome, Mr. Verma. Is there anything else I can help you with?
+Customer: No, that is all. Goodbye.
+Agent: Thank you for calling Horizon Bank. Have a great day. Goodbye.
+======================================================================"
+CALL_020,2024-07-19,14:30:00,04:55,295,Arjun,AGT-2005,Nisha Kulkarni,CUST-5016,Account Opening Inquiry,General Inquiry,account_opening_inquiry,transcript_020.txt,N/A,English,Inbound,New Accounts,20,Yes,"CALL TRANSCRIPT
+======================================================================
+Agent: Thank you for calling Horizon Bank. My name is Arjun. How may I assist you today?
+Customer: Hi Arjun, my name is Nisha Kulkarni. I recently moved to Pune for work and I want to open a savings account with your bank. A colleague recommended Horizon Bank. I wanted to know about the account types and the process.
+Agent: Welcome, Ms. Kulkarni. We would be delighted to have you as a customer. Let me walk you through our savings account options. We offer three types of savings accounts. The first is our Basic Savings Account which requires a minimum balance of just Rs 1,000. It comes with a debit card, net banking, and mobile banking access. The second is our Premium Savings Account which requires a minimum balance of Rs 25,000 and offers additional benefits like higher interest rates, free cheque book, unlimited ATM withdrawals, and a complimentary personal accident insurance cover of Rs 5 lakhs. The third is our Salary Account which has zero minimum balance requirement and can be set up through your employer.
+Customer: The Premium Savings Account sounds interesting. What is the interest rate?
+Agent: For the Premium Savings Account, you earn 4 percent per annum on balances up to Rs 1 lakh, 5 percent on balances between Rs 1 lakh and Rs 5 lakhs, and 6 percent on balances above Rs 5 lakhs. The interest is calculated on a daily balance basis and credited quarterly. These rates are quite competitive compared to other banks in the market.
+Customer: That is good. What documents do I need to open the account?
+Agent: For account opening, you will need the following documents. One proof of identity such as Aadhaar card, PAN card, or passport. One proof of address such as Aadhaar card, utility bill, or rental agreement. Two passport-size photographs. And your PAN card is mandatory for account opening. If you are opening a salary account, you would additionally need your company's salary letter or employee ID card. Since you mentioned you recently moved to Pune, a rental agreement with your current Pune address would be ideal as proof of address.
+Customer: I have all these documents. Can I open the account online or do I need to visit a branch?
+Agent: Great news, Ms. Kulkarni. You can open the account entirely online through our video KYC process. Here is how it works. You download the Horizon Bank mobile app, fill in your details, upload photos of your documents, and then a video call will be scheduled with our KYC officer who will verify your identity through a short video interaction. The entire process takes about 15 to 20 minutes. Once verified, your account is opened instantly and you receive your account number and virtual debit card immediately. The physical debit card and welcome kit are dispatched within 5 to 7 working days.
+Customer: That is very convenient. Is there any account opening fee?
+Agent: The Premium Savings Account has a one-time account opening fee of Rs 500. However, if you open the account online through the video KYC process, the fee is waived as a special offer. So I would definitely recommend the online route. There is also no annual maintenance charge for the first year. From the second year onwards, the maintenance charge is Rs 250 per quarter, which is waived if your quarterly average balance is above Rs 50,000.
+Customer: That is a great offer. I will open it online today itself. One more question, can I also apply for a credit card at the same time?
+Agent: Absolutely. Once your savings account is opened and active, you can apply for a credit card through the app. As a new premium account holder, you are pre-approved for our Horizon Platinum Credit Card with a credit limit based on your income. The application is instant and you will receive a decision within 2 minutes. I would recommend waiting about a week after account opening before applying, as this allows your account to be fully set up in our systems, which improves the chances of approval and a higher credit limit.
+Customer: That is very helpful information, Arjun. I think I am ready to get started. Thank you for explaining everything so clearly.
+Agent: It was my pleasure, Ms. Kulkarni. If you face any issues during the online account opening process, please do not hesitate to call us back. We also have a dedicated onboarding helpline available from 9 AM to 9 PM for new customers. Is there anything else I can help you with?
+Customer: No, that covers everything. Thank you so much, Arjun. I am looking forward to banking with Horizon.
+Agent: Thank you for choosing Horizon Bank, Ms. Kulkarni. Welcome aboard. Have a wonderful day. Goodbye.
+======================================================================"

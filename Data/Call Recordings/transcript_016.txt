@@ -1,0 +1,32 @@
+======================================================================
+CALL TRANSCRIPT
+======================================================================
+
+Agent: Thank you for calling Horizon Bank. My name is Sneha. How may I assist you today?
+Customer: I am absolutely furious right now. I have been charged Rs 8,500 on my credit card for a purchase I never made. And to make things worse, when I tried to raise a dispute on the app, it said I need to call the bank. I have been on hold for 20 minutes before getting through to you. This is unacceptable.
+Agent: I sincerely apologize for the long wait time and for the distress this has caused you, Mr. Patel. I understand how frustrating this must be, especially after already trying to resolve it through the app. Let me help you right away. Could you please provide your credit card number or registered mobile number?
+Customer: Card ends in 5678. Mobile is 99001-22334.
+Agent: Thank you. For verification, could you please confirm the CVV and your billing address?
+Customer: CVV is 445. Billing address is 14, Shanti Nagar, Ahmedabad.
+Agent: Thank you, Mr. Patel. I can see the transaction you are referring to. It is a charge of Rs 8,500 at a merchant called TravGo Booking dated the 10th of this month. Can you confirm you did not make this booking?
+Customer: I have never even heard of TravGo Booking. I was at home that entire week. I have not booked any travel. My wife and I did not go anywhere. This is clearly a fraud or an error on your bank's part. I want this reversed immediately and I want to know how my card details were compromised.
+Agent: I completely understand your anger, Mr. Patel, and I want to assure you we are taking this very seriously. Let me first block your current card to prevent any further misuse. I am doing that right now. Your card ending in 5678 is now blocked. Now, regarding the dispute, I am raising a chargeback for the Rs 8,500 transaction under our fraud protection policy. The amount will be provisionally credited to your account within 2 working days while the investigation proceeds.
+Customer: Provisionally? What does that mean? It should be permanently reversed since I did not make the purchase.
+Agent: I understand your concern. Provisional credit means the amount will be credited to your account temporarily while the investigation is ongoing. If the investigation confirms that this is indeed an unauthorized transaction, the credit becomes permanent. This is standard process followed by all banks. The investigation typically takes 7 to 10 working days. In 95 percent of cases like this, the dispute is resolved in the customer's favor.
+Customer: Ninety-five percent is not a hundred percent, Sneha. I want a guarantee that my money will be returned. I have been a premium credit card holder for 5 years and I pay my bills on time every single month. This is how you treat your loyal customers?
+Agent: Mr. Patel, I hear you and I completely understand. Your loyalty to Horizon Bank is truly valued. Let me also set up a replacement card for you with enhanced security features. Additionally, I am going to escalate this case to our senior fraud investigation team and mark it as priority. You will receive a call from them within 48 hours. I am also noting in the system that you have requested a personal follow-up, and I will make sure you are kept informed at every stage.
+Customer: Fine. But I also want you to tell me how this happened. Was there a data breach?
+Agent: Our preliminary analysis shows that the transaction was made online, which means your card number, expiry date, and CVV were used. This could have happened through various means such as a phishing email, a compromised website where you previously used your card, or a data breach at a merchant. Our fraud team will investigate the exact source. In the meantime, I strongly recommend changing your online banking passwords and monitoring your other bank accounts for any suspicious activity.
+Customer: This is a nightmare. I trusted your bank with my financial data and this happens. I am seriously considering closing this card once this is resolved.
+Agent: I truly understand your frustration, Mr. Patel, and I want you to know that we are doing everything in our power to resolve this and prevent it from happening again. If you decide to keep the card, I can also enroll you in our advanced fraud alert service which sends instant push notifications for every transaction above Rs 1,000, and you can approve or decline transactions in real-time.
+Customer: That should have been enabled by default. Why was it not already active on my card?
+Agent: You make a fair point, and I apologize for that oversight. I am enabling it right now at no additional cost. You will receive a notification to download and activate the secure transaction app. Is there anything else I can do for you today, Mr. Patel?
+Customer: No. Just make sure the fraud team calls me. And I want this resolved within a week, not ten working days.
+Agent: I will personally ensure the team prioritizes your case and reaches out to you within 48 hours. Thank you for your patience, Mr. Patel. We will make this right.
+Customer: Goodbye.
+Agent: Thank you for calling Horizon Bank. Goodbye.
+
+======================================================================
+Total segments: 68
+Duration: 06:15
+======================================================================

@@ -1,0 +1,30 @@
+======================================================================
+CALL TRANSCRIPT
+======================================================================
+
+Agent: Thank you for calling Horizon Bank. My name is Neha. How may I help you today?
+Customer: Neha, I need help immediately. I think I lost my debit card. I was at the mall about an hour ago and I cannot find it in my purse. I have checked everywhere. I am really worried someone might use it.
+Agent: I understand your concern, Mrs. Verma, and I want to assure you that we will take care of this right away. Let me first verify your identity. Could you please provide your account number or registered mobile number?
+Customer: My registered mobile number is 98765-43210. My name is Sunita Verma.
+Agent: Thank you. I am sending a one-time password to your registered mobile number. Could you please share the OTP for verification?
+Customer: Yes, I got it. The OTP is 4521.
+Agent: Thank you for verifying. I can see your account. I will now proceed to hot-list your debit card immediately so that no unauthorized transactions can take place. Could you please confirm the last four digits of the card you want to block?
+Customer: It is 7890. Please hurry, Neha.
+Agent: I have already initiated the block. Your card ending in 7890 is now blocked and no further transactions will be processed. I can also confirm that there have been no unauthorized transactions on your card since your last known usage. Would you like me to check your recent transactions?
+Customer: Yes, please. I used it at a grocery store this morning around 10 AM. I want to make sure nothing happened after that.
+Agent: I can see your last transaction was at Big Bazaar for Rs 1,250 at 10:15 AM. There are no transactions after that, so you are completely safe. No need to worry, Mrs. Verma.
+Customer: Oh, thank god. That is a relief. Now how do I get a new card?
+Agent: I can raise a replacement card request for you right now. The new card will be dispatched within 5 to 7 working days and delivered to your registered address. There is a replacement fee of Rs 200 plus GST which will be debited from your account. Would you like me to proceed?
+Customer: Yes, please go ahead. I need the card urgently though. Is there any way to get it faster?
+Agent: I understand. Unfortunately, the standard delivery timeline is 5 to 7 working days. However, if you visit your home branch with your ID proof, they can issue an instant debit card on the spot. That might be a quicker option for you.
+Customer: That is a good idea. Which branch should I visit?
+Agent: Your home branch is the MG Road branch. You just need to carry your Aadhaar card or PAN card and your passbook. They will verify your identity and issue the card immediately. Would you still like me to place the replacement order as well, just in case?
+Customer: No, I will go to the branch tomorrow morning. But thank you for the information, Neha. You have been very helpful.
+Agent: You are most welcome, Mrs. Verma. I am glad I could help. Is there anything else you need assistance with?
+Customer: No, that is all. Thank you again and goodbye.
+Agent: Thank you for calling Horizon Bank. Please do visit the branch at your earliest convenience. Take care. Goodbye.
+
+======================================================================
+Total segments: 45
+Duration: 04:15
+======================================================================

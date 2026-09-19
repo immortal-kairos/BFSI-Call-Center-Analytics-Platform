@@ -1,0 +1,21 @@
+call_id,primary_sentiment,sentiment_score,customer_satisfaction,agent_compliance_score,golden_journey_compliance_pct,sop_violations,sop_violation_details,first_call_resolution,avg_handle_time_rating,call_quality_score,escalation_flag,follow_up_required,intent_detected,key_phrases
+CALL_001,Negative,-0.65,2.5,88,75,1,SOP-004: Agent took slightly longer than 30 seconds to acknowledge frustration at the start,Yes,Normal,72,No,Yes,complaint_escalation,angry|fed up|frustrated|delayed|priority|follow up|chasing down
+CALL_002,Negative,-0.4,3.5,95,90,0,None,Yes,Normal,85,No,Yes,complaint_escalation,late|not received|wrong address|PDR|replacement|investigation|refund
+CALL_003,Very Negative,-0.92,1.0,62,40,4,SOP-004: Agent failed to show empathy; SOP-006: Agent suggested placing another order which is an unauthorized workaround; SOP-007: Poor call closure; SOP-002: Agent's tone was condescending from the start,No,High,35,Yes,No,complaint_escalation,ridiculous|disgusting|emotional intelligence|bankrupt|fraud|condescending|file a dispute
+CALL_004,Positive,0.55,4.5,100,100,0,None,Yes,Low,95,No,No,transaction_dispute,overcharged|billing|correct amount|apologize|my bad|no problem
+CALL_005,Neutral,0.1,4.0,100,100,0,None,Yes,Normal,90,No,No,emi_inquiry,EMI|outstanding balance|prepayment|prepayment charge|recalculate|net banking
+CALL_006,Mixed,-0.15,4.5,100,100,0,None,Yes,Normal,95,No,Yes,card_blocking,lost my card|block immediately|hot-list|unauthorized|replacement|branch visit|instant debit card
+CALL_007,Negative,-0.55,3.8,100,100,0,None,Yes,Normal,92,No,Yes,fraud_report,fraudulent transaction|SMS alert|chargeback|zero liability|provisional credit|virtual credit card|recurring payments
+CALL_008,Positive,0.45,4.5,100,100,0,None,Yes,Low,95,No,No,account_balance_inquiry,balance|mini statement|recent transactions|email statement
+CALL_009,Positive,0.7,5.0,100,100,0,None,Yes,Normal,98,No,No,loan_status_inquiry,approved|sanction letter|EMI|disbursement|processing fee|prepayment|property insurance
+CALL_010,Neutral,0.05,4.0,95,90,0,None - Minor: Agent could have proactively offered senior citizen rates,Yes,Normal,88,No,Yes,fd_interest_inquiry,FD rates|maturity|renewal|premature withdrawal|senior citizen|compounding|quarterly
+CALL_011,Negative,-0.3,3.5,95,85,0,None,Yes,Normal,85,No,No,net_banking_issue,login failed|invalid credentials|account locked|password expired|reset link|2FA|authenticator app
+CALL_012,Neutral,0.15,4.0,100,100,0,None,Yes,Normal,90,No,Yes,kyc_update,KYC|PAN|Aadhaar|account frozen|video KYC|documents|branch visit|unfreeze
+CALL_013,Negative,-0.35,3.8,100,90,0,None,Yes,Normal,88,No,Yes,payment_failure,NEFT failed|money deducted|not credited|UTR number|reversal|RBI guideline|2 working days
+CALL_014,Positive,0.5,4.5,100,100,0,None,Yes,Low,95,No,No,cheque_book_request,cheque book|25 leaves|registered address|courier|7 working days|free of charge
+CALL_015,Neutral,0.2,4.0,100,100,0,None,Yes,Low,92,No,No,loan_prepayment,prepay|foreclose|penalty|outstanding|reduce EMI|reduce tenure|net banking
+CALL_016,Very Negative,-0.8,2.5,90,80,1,SOP-005: Agent did not proactively disclose the fraud alert service until customer pointed it out,Yes,High,72,No,Yes,credit_card_dispute,furious|unacceptable|20 minutes on hold|fraud| TravGo|provisional credit|data breach|close this card|fraud alert service
+CALL_017,Neutral,0.05,4.0,95,90,0,None,Yes,Normal,88,No,Yes,insurance_claim,insurance claim|cashless|hospitalization|documents|TPA|pre-authorization|reimbursement|sum insured
+CALL_018,Very Negative,-0.85,3.5,95,95,0,None - Excellent handling of a difficult escalation. Agent took ownership and provided concrete resolution.,Yes,High,88,Yes,Yes,complaint_escalation,speak to your manager|fourth time|Rs 3000|misclassified|salary account|refund|branch manager|written apology|banking ombudsman
+CALL_019,Neutral,0.25,4.5,100,100,0,None,Yes,Low,95,No,No,pin_reset,PIN reset|wrong PIN|blocked|OTP|PIN kit|ATM|instant PIN|unblock
+CALL_020,Positive,0.65,5.0,100,100,0,None,Yes,Normal,97,No,No,account_opening_inquiry,open an account|savings account|premium|interest rate|video KYC|documents|fee waiver|credit card pre-approval

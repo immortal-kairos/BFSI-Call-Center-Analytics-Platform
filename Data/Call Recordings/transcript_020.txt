@@ -1,0 +1,26 @@
+======================================================================
+CALL TRANSCRIPT
+======================================================================
+
+Agent: Thank you for calling Horizon Bank. My name is Arjun. How may I assist you today?
+Customer: Hi Arjun, my name is Nisha Kulkarni. I recently moved to Pune for work and I want to open a savings account with your bank. A colleague recommended Horizon Bank. I wanted to know about the account types and the process.
+Agent: Welcome, Ms. Kulkarni. We would be delighted to have you as a customer. Let me walk you through our savings account options. We offer three types of savings accounts. The first is our Basic Savings Account which requires a minimum balance of just Rs 1,000. It comes with a debit card, net banking, and mobile banking access. The second is our Premium Savings Account which requires a minimum balance of Rs 25,000 and offers additional benefits like higher interest rates, free cheque book, unlimited ATM withdrawals, and a complimentary personal accident insurance cover of Rs 5 lakhs. The third is our Salary Account which has zero minimum balance requirement and can be set up through your employer.
+Customer: The Premium Savings Account sounds interesting. What is the interest rate?
+Agent: For the Premium Savings Account, you earn 4 percent per annum on balances up to Rs 1 lakh, 5 percent on balances between Rs 1 lakh and Rs 5 lakhs, and 6 percent on balances above Rs 5 lakhs. The interest is calculated on a daily balance basis and credited quarterly. These rates are quite competitive compared to other banks in the market.
+Customer: That is good. What documents do I need to open the account?
+Agent: For account opening, you will need the following documents. One proof of identity such as Aadhaar card, PAN card, or passport. One proof of address such as Aadhaar card, utility bill, or rental agreement. Two passport-size photographs. And your PAN card is mandatory for account opening. If you are opening a salary account, you would additionally need your company's salary letter or employee ID card. Since you mentioned you recently moved to Pune, a rental agreement with your current Pune address would be ideal as proof of address.
+Customer: I have all these documents. Can I open the account online or do I need to visit a branch?
+Agent: Great news, Ms. Kulkarni. You can open the account entirely online through our video KYC process. Here is how it works. You download the Horizon Bank mobile app, fill in your details, upload photos of your documents, and then a video call will be scheduled with our KYC officer who will verify your identity through a short video interaction. The entire process takes about 15 to 20 minutes. Once verified, your account is opened instantly and you receive your account number and virtual debit card immediately. The physical debit card and welcome kit are dispatched within 5 to 7 working days.
+Customer: That is very convenient. Is there any account opening fee?
+Agent: The Premium Savings Account has a one-time account opening fee of Rs 500. However, if you open the account online through the video KYC process, the fee is waived as a special offer. So I would definitely recommend the online route. There is also no annual maintenance charge for the first year. From the second year onwards, the maintenance charge is Rs 250 per quarter, which is waived if your quarterly average balance is above Rs 50,000.
+Customer: That is a great offer. I will open it online today itself. One more question, can I also apply for a credit card at the same time?
+Agent: Absolutely. Once your savings account is opened and active, you can apply for a credit card through the app. As a new premium account holder, you are pre-approved for our Horizon Platinum Credit Card with a credit limit based on your income. The application is instant and you will receive a decision within 2 minutes. I would recommend waiting about a week after account opening before applying, as this allows your account to be fully set up in our systems, which improves the chances of approval and a higher credit limit.
+Customer: That is very helpful information, Arjun. I think I am ready to get started. Thank you for explaining everything so clearly.
+Agent: It was my pleasure, Ms. Kulkarni. If you face any issues during the online account opening process, please do not hesitate to call us back. We also have a dedicated onboarding helpline available from 9 AM to 9 PM for new customers. Is there anything else I can help you with?
+Customer: No, that covers everything. Thank you so much, Arjun. I am looking forward to banking with Horizon.
+Agent: Thank you for choosing Horizon Bank, Ms. Kulkarni. Welcome aboard. Have a wonderful day. Goodbye.
+
+======================================================================
+Total segments: 52
+Duration: 04:55
+======================================================================

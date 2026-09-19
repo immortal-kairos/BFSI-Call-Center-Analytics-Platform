@@ -1,0 +1,28 @@
+======================================================================
+CALL TRANSCRIPT
+======================================================================
+
+Agent: Thank you for calling Horizon Bank. My name is Arjun. How may I assist you today?
+Customer: Hi Arjun, this is Suresh Nair. I have a car loan with your bank and I want to close it completely. I recently received a bonus at work and I want to use that to clear my loan. My loan account number is HL-2022-33445.
+Agent: That is great news, Mr. Nair. I would be happy to help you with the loan closure. Could you please verify your date of birth for security purposes?
+Customer: Sure, 12th June 1979.
+Agent: Thank you. I can see your car loan here. The original loan amount was Rs 8 lakhs for a Maruti Suzuki Baleno with a tenure of 60 months at 9.2 percent interest. You have been paying EMI of Rs 16,670 regularly. Your current outstanding principal is Rs 3,45,200 and the foreclosure amount including any applicable charges would be approximately Rs 3,47,800.
+Customer: Why is the foreclosure amount higher than the outstanding principal? What are these additional charges?
+Agent: Good question, Mr. Nair. The difference of approximately Rs 2,600 includes the prepayment penalty of 3 percent on the principal since your loan is less than 12 months from the last prepayment, plus any accrued interest up to the date of closure. However, I notice that your loan started in January 2022, so it has been more than 24 months. Let me recalculate. Since the loan is over 24 months old, the prepayment penalty of 3 percent does not apply as per RBI guidelines for individual borrowers. The foreclosure amount would just be the outstanding principal plus accrued interest, which would be approximately Rs 3,46,100.
+Customer: Oh, that is much better. How do I make the payment?
+Agent: You can make the foreclosure payment through net banking, the mobile app, or at your home branch. If you are making the payment online, the process is straightforward. Go to the loans section, select your car loan, click on prepay or close loan, enter the amount, and confirm. Once the payment is processed, the loan will be marked as closed within 2 to 3 working days.
+Customer: And after closure, what documents do I get?
+Agent: Once the loan is fully closed, we will send you the following documents. A loan closure letter confirming zero outstanding, the original loan agreement with a closed stamp, a no-dues certificate or NOC, and an updated hypothecation removal form that you will need to submit to the RTO to get the hypothecation removed from your RC book. These documents will be dispatched to your registered address within 7 to 10 working days after closure.
+Customer: How long does the RTO hypothecation removal take?
+Agent: The RTO process typically takes 15 to 30 working days depending on your local RTO. You need to submit the NOC, the original RC book, a copy of your insurance, and a completed form to the RTO. We also offer an RTO assistance service where our partner will handle the entire process for you for a nominal fee of Rs 1,500. Would you be interested in that?
+Customer: No, I will handle the RTO process myself. Is there anything else I need to do before making the foreclosure payment?
+Agent: Just ensure that there are no pending EMI payments. Your next EMI of Rs 16,670 is due on the 5th of next month. If you are closing the loan before that date, you can include the upcoming EMI amount in the foreclosure payment or the system will automatically adjust. I would recommend making the foreclosure payment a day or two before the EMI date to avoid any confusion.
+Customer: That makes sense. I will make the payment next week. Thank you for the detailed information, Arjun.
+Agent: You are welcome, Mr. Nair. Congratulations on clearing your loan. Is there anything else I can help with?
+Customer: No, that is all. Goodbye.
+Agent: Thank you for calling Horizon Bank. Have a wonderful day. Goodbye.
+
+======================================================================
+Total segments: 40
+Duration: 04:20
+======================================================================

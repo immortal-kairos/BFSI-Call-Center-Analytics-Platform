@@ -1,0 +1,22 @@
+======================================================================
+CALL TRANSCRIPT
+======================================================================
+
+Agent: Thank you for calling Horizon Bank. My name is Rajesh. How may I assist you today?
+Customer: Hi Rajesh, this is Lakshmi Iyer. I need to request a new cheque book. My account number is SB-2019-11223.
+Agent: Of course, Mrs. Iyer. I would be happy to help you with that. Could you please confirm your date of birth for verification?
+Customer: Sure, 5th January 1968.
+Agent: Thank you. I can see your savings account. How many cheque leaves would you like in your new cheque book? We offer cheque books with 25 and 50 leaves.
+Customer: 25 leaves should be sufficient. How long will it take to deliver?
+Agent: The cheque book will be dispatched within 3 to 5 working days and delivered to your registered address by speed post. You will receive an SMS once it is dispatched with the tracking number. Is there a particular reason you are requesting a new cheque book? Are you running low on leaves?
+Customer: Yes, I only have about 4 leaves left and I have some cheque payments coming up for my son's school fees and insurance premium.
+Agent: I understand. I would also like to let you know that for regular payments like school fees and insurance premiums, you can set up standing instructions or use NEFT and RTGS through net banking. This would save you the hassle of writing cheques each time and is also faster.
+Customer: That is a good suggestion. I will look into that. For now, please proceed with the cheque book request.
+Agent: Done, Mrs. Iyer. Your cheque book request has been placed. The request reference number is CHQ-887766. There is no charge for this as you have a premium savings account with us. Is there anything else I can help you with?
+Customer: No, that is all. Thank you, Rajesh.
+Agent: You are welcome, Mrs. Iyer. Thank you for calling Horizon Bank. Have a wonderful day. Goodbye.
+
+======================================================================
+Total segments: 22
+Duration: 02:10
+======================================================================

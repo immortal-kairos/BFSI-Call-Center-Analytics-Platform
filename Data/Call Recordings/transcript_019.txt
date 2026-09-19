@@ -1,0 +1,26 @@
+======================================================================
+CALL TRANSCRIPT
+======================================================================
+
+Agent: Thank you for calling Horizon Bank. My name is Priya. How may I assist you today?
+Customer: Hi Priya, I need to reset my debit card PIN. I forgot it and my card got blocked after entering the wrong PIN three times at the ATM.
+Agent: Of course, Mr. Verma. I can help you with that. Could you please provide your account number or customer ID?
+Customer: My customer ID is CUST-776655.
+Agent: Thank you. For verification, could you please confirm your date of birth and the last 4 digits of your debit card?
+Customer: DOB is 9th March 1982. Card ends in 2345.
+Agent: Thank you. I can see your account. I will now send an OTP to your registered mobile number 88776-54433. Please share the OTP when you receive it.
+Customer: Got it. The OTP is 7832.
+Agent: Thank you. I have verified your identity. Your debit card ending in 2345 has been temporarily blocked due to incorrect PIN attempts. I am now unblocking the card and initiating a PIN reset. You will receive a new PIN kit by post at your registered address within 5 to 7 working days. The PIN kit will contain your new 4-digit PIN in a sealed envelope.
+Customer: Is there a faster way? I need to use my card this weekend.
+Agent: Yes, you have two faster options. First, you can visit any Horizon Bank ATM with your debit card. Insert the card, select the PIN change option, and it will allow you to set a new PIN using the OTP sent to your registered mobile. Second, you can visit your home branch with your Aadhaar card and they can generate an instant PIN for you at the counter.
+Customer: The ATM option sounds convenient. Will it work even though the card is blocked?
+Agent: I have already unblocked your card in our system. It will take about 15 minutes for the unblock to reflect across all systems. After that, you can visit any ATM and use the mobile OTP-based PIN reset option. Just make sure your registered mobile number is active and with you when you visit the ATM.
+Customer: Perfect. I will go to the ATM in about an hour. Thank you, Priya.
+Agent: You are welcome, Mr. Verma. Is there anything else I can help you with?
+Customer: No, that is all. Goodbye.
+Agent: Thank you for calling Horizon Bank. Have a great day. Goodbye.
+
+======================================================================
+Total segments: 24
+Duration: 02:30
+======================================================================

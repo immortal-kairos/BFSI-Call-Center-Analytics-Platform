@@ -1,0 +1,32 @@
+======================================================================
+CALL TRANSCRIPT
+======================================================================
+
+Agent: Thank you for calling Horizon Bank. My name is Rajesh. How may I assist you today?
+Customer: Rajesh, there is a fraudulent transaction on my credit card. I just got an SMS alert for a charge of Rs 45,000 that I did not make. This is absolutely unacceptable. I need this resolved immediately.
+Agent: I am sorry to hear about this, Mr. Mehta. I understand how concerning this must be. Let me help you right away. Could you please provide your credit card number or registered mobile number so I can look into this?
+Customer: My mobile number is 99887-76655 and the card ends in 3456.
+Agent: Thank you. For security verification, could you please confirm your date of birth and the CVV of your card?
+Customer: My date of birth is 22nd July 1985. The CVV is 872.
+Agent: Thank you, Mr. Mehta. I can see the transaction you are referring to. It is a charge of Rs 45,000 at an online merchant called ElectroMart International dated today at 2:35 PM. I understand you did not make this purchase.
+Customer: Absolutely not! I have never even heard of this ElectroMart. I was at my office the whole day. Someone has clearly stolen my card details and used them. I want this reversed right now and I want my card blocked.
+Agent: I completely understand, and I want to assure you that we take fraud very seriously. I am taking the following actions immediately. First, I am blocking your card ending in 3456 to prevent any further unauthorized use. Second, I am raising a dispute for this transaction under our fraud protection guarantee. Could you confirm that you have your card in your possession right now?
+Customer: Yes, I have the physical card right here with me. So how did someone use it online? This is a security breach in your systems, Rajesh. I am very unhappy about this.
+Agent: I understand your frustration, Mr. Mehta. When you have the physical card, this typically means the card details may have been compromised through a phishing attempt, a data breach at a merchant where you previously used the card, or through a skimming device. Our fraud detection system did flag this transaction, which is why you received the SMS alert promptly. The good news is that under our zero liability policy, you are fully protected against fraudulent transactions as long as you report them promptly, which you have done.
+Customer: Okay, so what happens next? When will I get my money back?
+Agent: I have raised a chargeback dispute for the Rs 45,000 transaction. The investigation will take up to 7 working days. During this period, the amount will be provisionally credited back to your account within 2 working days so you are not out of pocket while the investigation is ongoing. If the investigation confirms fraud, the credit becomes permanent.
+Customer: That is somewhat reassuring. But what about my card? I use it for everything. How do I get a replacement?
+Agent: I have already initiated the replacement for your credit card. The new card with a new number will be dispatched within 5 to 7 working days to your registered address. In the meantime, I can issue you a virtual credit card that you can use for online transactions immediately through our mobile app. Would you like me to set that up for you?
+Customer: Yes, please do that. I have some recurring payments linked to this card. What happens to those?
+Agent: Good question. Once your new card is activated, you will need to update your card details with the merchants for recurring payments. I would recommend making a list of all your recurring subscriptions and utility bills so you can update them once the new card arrives. The virtual card I am setting up will have a different number, so it will not work for existing recurring mandates.
+Customer: This is a lot of hassle, Rajesh. I have been a loyal customer for 8 years and this is how my data gets compromised.
+Agent: I truly apologize for the inconvenience, Mr. Mehta. Your loyalty means a lot to us. I am noting in the system that you would like a follow-up call once the investigation is complete. Our fraud team will also reach out if they need any additional information from you. Is there anything else I can assist you with?
+Customer: No, just make sure this gets resolved quickly. And I want to be kept in the loop throughout the investigation.
+Agent: Absolutely, Mr. Mehta. You will receive SMS updates at every stage. You can also track the dispute status through our mobile app under the cards section. Thank you for your patience and for reporting this promptly. Is there anything else?
+Customer: No, that is all for now. Goodbye.
+Agent: Thank you for calling Horizon Bank. We will resolve this for you. Goodbye.
+
+======================================================================
+Total segments: 62
+Duration: 05:50
+======================================================================

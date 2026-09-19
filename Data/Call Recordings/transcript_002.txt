@@ -1,0 +1,36 @@
+======================================================================
+CALL TRANSCRIPT
+======================================================================
+
+Customer: Thank you for calling Quaschaon. This is Candace. How may I help you?
+Agent: I still have not received my order. You said I would receive it on the 20th. It's how the 22nd. Still nothing. I don't know what's going on, but if it's not too much of a bother to you, I would really, really, really know love to get what I paid for. You know what I mean?
+Customer: Oh, if it's beyond the promise delivery date, we definitely need to look into that. May have your order number and your full name so I can check for you.
+Agent: That's exactly what I'm thinking. Like, I don't understand what was taking so long. Anyway, the order number is 498. 4977. And my name is Tabitha Ratchid.
+Customer: Thank you, Tabitha. I will now go ahead and pull up your order and hopefully I can give you an immediate answer one moment. Please. Go ahead. Thank you. Okay, like what you said, the estimated delivery date is on the 20th. It's not 20 seconds. So it's two days late. Normally, when a person is late like this, we send an email informing you of the delay. So let me visit the FedEx website and track it.
+Agent: Thank you, Candace. That would be appreciated. I actually haven't tried tracking it on the FedEx website since you already give me the delivery date through email. So yes, please go ahead.
+Customer: Okay. According to the FedEx note here, your parcel was delivered on the 20th at 10 a.m. It said that it was left on the front porch. Have you tried checking your front porch?
+Agent: What? What? What? What you're kidding, right? Okay. Okay. First of all, my apartment has no front porch. Second, the only way to deliver parcels in a residence is by leaving them to the concierge. Third, I was at home the whole day on the 20th and no one literally no one knocked on my door or called my number to notify me of a parcel. So whatever this FedEx guy is saying, his lying. Okay. His lying.
+Customer: Yes, that's definitely odd. Have you tried checking with your buildings concierge to see if they have kept a package for you?
+Agent: I just checked this morning and the answer is no. Otherwise, I wouldn't be calling you.
+Customer: Yeah. Your neighbors also wouldn't happen to receive it, right? Since as you said, all parcels go to the concierge.
+Agent: Correct. And if the note says he left it on my doorstep, again, that's impossible. No one can access our doorsteps here except us 10. So there's clearly a mistake here.
+Customer: Yes, that makes sense. So here's what we're going to do a tab with it is likely that FedEx delivered the order to the wrong address. So I will file a PDF and our claim on your behalf. It means parcel delivered not received. What this does is to let FedEx investigate to find your missing parcel. And after the investigation, we will either refund, replace or find your missing parcel. Okay. Yeah. And for me to initiate the claim, I will send you an email right now. Please reply to that email confirming that you have not received your parcel. Your response to that email is very important because that will serve as the documentation proving to FedEx that you are requesting for us to file a claim on your behalf.
+Agent: Okay. Whatever happens. I'm going to get my refund though, right?
+Customer: You're right. Of course. And the sooner they find your parcel, the better. By the way, in the event that the parcel isn't recovered, would you prefer a replacement or refund?
+Agent: I need to replace them for that. I don't want to refund.
+Customer: Okay. I will make note of that. And after the investigation, which usually takes five to seven business days, I will check with the supplier for its availability availability. And then they can process the replacement for you.
+Agent: Okay. It's disappointing that this is to happen. But okay, whatever. At least I don't have to file a dispute. To be honest, I was already thinking of calling my bank this morning and filing a dispute.
+Customer: Yes. This is definitely not the experience that we want you to have, but we will try our best to make this as easy as possible for you considering the situation. I will also keep this case in progress. So whatever questions you might have during the investigation, you just reply to the same email thread. And I will be there to answer your questions.
+Agent: So let me get this straight. Seven business days for the investigation. And if it isn't found, you're going to check with a team if it's available. And if it's available, another seven days to deliver the replacement.
+Customer: Yes, Tabitha. That's correct. But of course, if they find the parcel during the investigation, then you don't need to wait that long. That's already the maximum timeframe.
+Agent: Yeah. Well, I hope they do, but I honestly don't have much hope for it. But okay, replacement's fine, I guess.
+Customer: Okay, yeah, I cannot guarantee that 100% that they would find your missing parcel, but there have been cases in the past when they did find the missing parcel. I will, of course, update you throughout the process.
+Agent: Okay. So I guess that's my best option. What do you need me to do? Just reply to your email saying that I didn't receive a parcel.
+Customer: That's correct. I have just sent you the email.
+Agent: All right. I will reply in five minutes. I'm going to have my lunch break. What's your name again? Candace. All right. Candace. Thank you so much for that. So I need for now. I have to go. Bye.
+Customer: Enjoy your lunch, Tabitha. Thank you for calling. Who's Sean? Bye. All right.
+
+======================================================================
+Total segments: 43
+Duration: 05:36
+======================================================================

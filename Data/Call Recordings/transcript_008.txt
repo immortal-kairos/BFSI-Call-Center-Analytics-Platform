@@ -1,0 +1,24 @@
+======================================================================
+CALL TRANSCRIPT
+======================================================================
+
+Agent: Thank you for calling Horizon Bank. My name is Priya. How may I assist you today?
+Customer: Hi Priya, this is Meena Krishnan. I wanted to check my savings account balance and also request a statement for the last three months.
+Agent: Of course, Mrs. Krishnan. Could you please provide your account number for verification?
+Customer: Sure, my account number is SB-2023-55421.
+Agent: Thank you. Could you also confirm your registered mobile number or date of birth?
+Customer: My date of birth is 8th November 1975.
+Agent: Perfect, thank you. Your current savings account balance is Rs 2,87,450. Would you like me to email you the account statement?
+Customer: Yes, please. I need it for the last three months. Actually, can you also tell me how much interest I earned in the last quarter?
+Agent: Certainly. In the last quarter, your account earned a total interest of Rs 1,847. I am now sending the account statement for April to June to your registered email address meena.krishnan@email.com. You should receive it within the next 10 minutes.
+Customer: That is great. Thank you, Priya. One more thing, I recently updated my address. Can you confirm if the new address is reflecting in the system?
+Agent: Let me check that for you. I can see the address update request was submitted on the 1st of this month. The new address is Flat 302, Green Valley Apartments, Koramangala, Bangalore 560034. It has been approved and is now updated in our system.
+Customer: Perfect, that is the correct address. Thank you for confirming.
+Agent: You are welcome, Mrs. Krishnan. Is there anything else I can help you with?
+Customer: No, that covers everything. Thank you for your help.
+Agent: Thank you for calling Horizon Bank. Have a wonderful day. Goodbye.
+
+======================================================================
+Total segments: 28
+Duration: 02:55
+======================================================================

@@ -1,0 +1,27 @@
+======================================================================
+CALL TRANSCRIPT
+======================================================================
+
+Agent: Thank you for calling Horizon Bank customer support. My name is Vikram. How may I assist you today?
+Customer: Hi Vikram, this is Amit Sharma. I have a personal loan with your bank and I wanted to check on my upcoming EMI. My loan account number is LN-2024-78432.
+Agent: Thank you, Mr. Sharma. Let me pull up your loan account. Could you please verify your date of birth for security purposes?
+Customer: Sure, it is 15th March 1988.
+Agent: Thank you for the verification. I can see your personal loan account here. The loan amount was five lakh rupees with a tenure of 36 months at 10.5 percent per annum. Your next EMI of Rs 16,133 is due on the 5th of next month.
+Customer: Okay, and how much is the outstanding balance right now? I am thinking of making a partial prepayment.
+Agent: Certainly, Mr. Sharma. As of today, your outstanding principal balance is Rs 3,42,560. If you are planning a partial prepayment, there is a prepayment charge of 2 percent on the amount being prepaid if it is done within the first 12 months. Since your loan started in January this year, the charge would still apply.
+Customer: Right, so if I prepay say one lakh rupees, how much would be the charge?
+Agent: The prepayment charge would be Rs 2,000 which is 2 percent of one lakh. After the prepayment, your EMI would be recalculated and reduced. Would you like me to simulate that for you?
+Customer: Yes, please. That would be helpful.
+Agent: If you prepay one lakh rupees, the outstanding would come down to approximately Rs 2,42,560. Your new EMI would reduce from Rs 16,133 to around Rs 11,400 approximately, keeping the same tenure. Alternatively, you could keep the EMI the same and reduce the tenure by about 8 months.
+Customer: I think I would prefer reducing the EMI amount. How do I go about making this prepayment?
+Agent: You can do it through our net banking portal under the loans section, or through the Horizon Bank mobile app. You can also visit your home branch and make the payment through a cheque or demand draft. The prepayment request will be processed within 2 to 3 working days.
+Customer: I will probably do it through the app. Is there anything else I need to know?
+Agent: Just make sure you have sufficient balance in your linked savings account before initiating the prepayment. Also, the EMI for the current month should be paid first before any prepayment is applied. Is there anything else I can help you with?
+Customer: No, that covers everything. Thank you for your help, Vikram.
+Agent: You are welcome, Mr. Sharma. Thank you for calling Horizon Bank. Have a great day. Goodbye.
+Customer: Goodbye.
+
+======================================================================
+Total segments: 38
+Duration: 03:42
+======================================================================

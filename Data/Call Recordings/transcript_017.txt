@@ -1,0 +1,26 @@
+======================================================================
+CALL TRANSCRIPT
+======================================================================
+
+Agent: Thank you for calling Horizon Bank. My name is Vikram. How may I assist you today?
+Customer: Vikram, I am Geeta Sharma. I have a health insurance policy through your bank and I filed a claim three weeks ago for a hospitalization in June. I have not received any update yet and I am getting very anxious. My claim number is HI-2024-44321.
+Agent: I understand your concern, Mrs. Sharma. Waiting for an insurance claim update can be stressful. Let me look into this right away. Could you please confirm your date of birth?
+Customer: It is 14th August 1972.
+Agent: Thank you. I can see your health insurance policy. It is our Horizon Health Plus plan with a sum insured of Rs 5 lakhs. Let me check the status of your claim. The claim was filed on the 25th of last month for a hospitalization at Apollo Hospitals. The claim amount is Rs 1,85,000. Let me see what the current status is.
+Customer: Yes, I was hospitalized for a gallbladder surgery. I submitted all the documents including the discharge summary, bills, and receipts within the first week. The hospital also sent their documents directly.
+Agent: I can see that all your documents have been received and the claim is currently under review by our claims assessment team. The status shows that the medical reviewer has requested an additional document. It appears that the detailed surgical report from the operating surgeon is needed to complete the assessment. This request was sent to you on the 3rd of this month via email.
+Customer: What email? I did not receive any email about additional documents. Let me check my spam folder. No, there is nothing there either. This is very irresponsible. I have been waiting thinking everything is fine and now you are telling me they are waiting for a document I was never informed about.
+Agent: I sincerely apologize, Mrs. Sharma. This should not have happened. Let me check the email address on file. The email was sent to geeta.sharma@email.com. Is this the correct email address?
+Customer: No, I changed my email to geeta.sharma72@gmail.com about two months ago. I updated it on the bank's app but I guess it was not updated for the insurance portal.
+Agent: That explains it. The insurance system still has your old email address. I am updating it right now to your new email. Now, regarding the additional document, I will immediately contact the claims team and inform them that the email was not received. I will also send the request to your new email address right now. The document you need is the operating surgeon's detailed report which should include the procedure performed, the surgical findings, and the post-operative diagnosis. You can get this from Apollo Hospitals.
+Customer: Okay, I can get that from the hospital. But this delay has already caused me a lot of stress. Is there any way to expedite the claim once I submit this document?
+Agent: Absolutely, Mrs. Sharma. I am marking your claim as a priority case. Once the surgical report is received, the claims team will process it within 3 working days instead of the usual 7 to 10 days. I am also requesting the claims manager to personally review your case given the communication gap that occurred. You should receive the reimbursement directly to your registered bank account within 5 working days of the claim being approved.
+Customer: That is somewhat reassuring. But I want to make sure this does not happen again. Can you ensure that all my future communications go to my new email address?
+Agent: I have updated your email address across all our systems including banking, insurance, and credit cards. You should receive a confirmation SMS and email shortly. Is there anything else I can help you with, Mrs. Sharma?
+Customer: No, that is all. I will get the surgical report from the hospital and submit it. Thank you, Vikram.
+Agent: Thank you, Mrs. Sharma. I apologize again for the inconvenience. Please do not hesitate to call if you need any further assistance. Goodbye.
+
+======================================================================
+Total segments: 50
+Duration: 04:45
+======================================================================

@@ -1,0 +1,30 @@
+======================================================================
+CALL TRANSCRIPT
+======================================================================
+
+Agent: Thank you for calling Horizon Bank. My name is Sneha. How may I help you today?
+Customer: Sneha, I have been trying to log into my net banking for the past three days and it keeps saying invalid credentials. I know my username and password are correct because I have been using the same ones for two years. This is extremely frustrating. I have important payments to make.
+Agent: I understand your frustration, Mr. Kapoor. Let me help you resolve this quickly. Could you please share your customer ID or account number?
+Customer: My customer ID is CUST-887766 and my account number is SB-2020-43210.
+Agent: Thank you. For verification, could you please confirm your registered email address?
+Customer: It is ravi.kapoor@email.com. I have been a customer for over 10 years and I have never faced this kind of issue.
+Agent: I appreciate your patience, Mr. Kapoor. I can see your account. Let me check what might be causing the login issue. I notice that your net banking access was temporarily locked after multiple failed login attempts. This is a security measure to protect your account. Can you recall if you might have entered the password incorrectly a few times?
+Customer: Well, I might have tried a couple of times on the first day when it did not work. But my password is correct. I have it saved in my password manager. Could someone have changed my password?
+Agent: No, your password has not been changed from our end. The most common reason for this issue is that the password might have expired. Our security policy requires password changes every 90 days, and I can see that your password was last changed 92 days ago. It has likely expired, which is why you are getting the invalid credentials message.
+Customer: Oh, I see. But I never received any email about the password expiry. You people should send reminders before the password expires, not after.
+Agent: You raise a valid point, Mr. Kapoor. We do send email reminders at 80 days and 87 days. I can check if those emails were delivered. In the meantime, let me help you reset your password right now. I am sending a password reset link to your registered email address. Could you please check your inbox?
+Customer: Let me check. Yes, I see the email. But there are also the reminder emails you mentioned. They went to my spam folder. So technically you did send them, but my email provider filtered them out.
+Agent: I understand. I would recommend adding our domain to your email safe senders list to prevent this in the future. Now, please click on the reset link in the email. It will take you to a page where you can set a new password. The new password should be at least 8 characters with a mix of uppercase, lowercase, numbers, and special characters.
+Customer: Okay, I clicked the link. It is asking me to enter my customer ID and then set a new password. Let me do that.
+Agent: Take your time. Once you have set the new password, try logging in. If you face any issues, I am here to help.
+Customer: Done. I set the new password. Let me try logging in now. Okay, it is asking me to set up two-factor authentication. I thought I already had that.
+Agent: Since your account was locked, the system is asking you to re-verify your 2FA setup. You can choose between OTP-based authentication or an authenticator app. I would recommend the authenticator app as it is more convenient and secure.
+Customer: Fine, I will set it up with the app. Give me a moment. Okay, it is done. I am logged in now. Finally. This took way too long.
+Agent: I am glad it is working now, Mr. Kapoor. I sincerely apologize for the inconvenience. To prevent this from happening again, please make a note to change your password every 90 days. You can also check your spam folder periodically for any bank communications. Is there anything else I can help you with?
+Customer: No, that is all. Thank you, Sneha. I appreciate your help even though the process was frustrating.
+Agent: Thank you for your understanding, Mr. Kapoor. Have a good day. Goodbye.
+
+======================================================================
+Total segments: 55
+Duration: 05:10
+======================================================================

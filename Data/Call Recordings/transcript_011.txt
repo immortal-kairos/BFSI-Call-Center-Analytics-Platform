@@ -1,0 +1,24 @@
+======================================================================
+CALL TRANSCRIPT
+======================================================================
+
+Agent: Thank you for calling Horizon Bank. My name is Vikram. How may I assist you today?
+Customer: Hello Vikram, I am Harish Joshi. I have some surplus funds and I am looking to open a fixed deposit. Could you tell me the current interest rates for different tenures?
+Agent: Of course, Mr. Joshi. I would be happy to share our current FD rates. For general citizens, the rates are as follows. For 7 to 14 days, it is 3.5 percent. For 15 to 45 days, 4 percent. For 46 to 90 days, 4.5 percent. For 3 to 6 months, 5.5 percent. For 6 to 9 months, 6 percent. For 1 year, 6.5 percent. For 1 to 2 years, 7 percent. And for 2 to 5 years, 7.1 percent.
+Customer: What about senior citizen rates? I am 63 years old.
+Agent: Excellent, Mr. Joshi. As a senior citizen, you are eligible for an additional 0.5 percent on all tenures. So for a 1-year FD, you would get 7 percent, and for 2 to 5 years, you would get 7.6 percent. These are some of the most competitive rates in the market right now.
+Customer: That sounds good. I am planning to deposit around 15 lakh rupees. For a 2-year tenure at 7.6 percent, what would be the maturity amount?
+Agent: Let me calculate that for you. For a principal of Rs 15 lakhs at 7.6 percent per annum compounded quarterly for 2 years, the maturity amount would be approximately Rs 17,43,500. The interest earned would be approximately Rs 2,43,500.
+Customer: That is a decent return. Can I break the FD prematurely if I need the money?
+Agent: Yes, premature withdrawal is allowed. However, there is a penalty of 1 percent on the applicable interest rate for the period the deposit remained with the bank. For example, if you break a 2-year FD after 6 months, you would get interest at the 6-month rate minus 1 percent penalty. I would recommend planning your liquidity needs before choosing the tenure.
+Customer: Is there a loan facility against the FD?
+Agent: Yes, you can avail a loan against your FD up to 90 percent of the deposit amount. The interest rate on the loan would be 1 percent above your FD rate. So in your case, it would be 8.6 percent. This is a good option if you need funds temporarily without breaking the FD. The processing is quick and there are no additional charges.
+Customer: That is useful to know. I think I will go with the 2-year FD. Can I open it online?
+Agent: Absolutely, Mr. Joshi. You can open the FD through our net banking portal or the mobile app. You just need to log in, go to the deposits section, select new fixed deposit, enter the amount, choose the tenure, and confirm. The FD will be opened instantly and the certificate will be available for download in your account. Would you like me to guide you through the process?
+Customer: No, I think I can manage that. Thank you for all the information, Vikram.
+Agent: You are welcome, Mr. Joshi. If you have any questions while opening the FD online, please feel free to call us back. Thank you for choosing Horizon Bank. Have a great day.
+
+======================================================================
+Total segments: 35
+Duration: 03:35
+======================================================================

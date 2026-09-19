@@ -1,0 +1,28 @@
+======================================================================
+CALL TRANSCRIPT
+======================================================================
+
+Agent: Thank you for calling Horizon Bank. My name is Neha. How may I help you today?
+Customer: Neha, I made a payment of Rs 25,000 through UPI to a vendor yesterday and the money has been debited from my account but the vendor says they have not received it. My account number is SB-2022-67890. This is the third time this has happened to me in the last two months.
+Agent: I am sorry to hear about this recurring issue, Mr. Deshmukh. Let me look into this immediately. Could you confirm your UPI ID and the date and time of the transaction?
+Customer: My UPI ID is anil.deshmukh@hbl. The payment was made yesterday at around 3:45 PM to the UPI ID vendor.stores@paytm.
+Agent: Thank you. For verification, could you please confirm the last 4 digits of your account number?
+Customer: It ends in 7890.
+Agent: I can see the transaction in our system. The amount of Rs 25,000 was debited from your account on the 15th at 3:45 PM and the UPI transaction reference number is 432156789012. Let me check the status of this transaction on the NPCI network. Please bear with me for a moment.
+Customer: Please hurry. The vendor is threatening to cancel my order if the payment is not confirmed by today.
+Agent: I understand the urgency, Mr. Deshmukh. I have checked the NPCI transaction status. The transaction shows as successful from our bank's end. The money has been credited to the beneficiary bank. However, the beneficiary bank may not have credited it to the vendor's account yet. This sometimes happens when there is a delay at the receiving bank's end. Let me check which bank the vendor's UPI ID is mapped to.
+Customer: It is a Paytm wallet. So what do I do now? My money is stuck somewhere in the middle.
+Agent: I can see that the receiving bank has acknowledged the credit. This means the money has reached the Paytm system. The issue might be that the vendor has not checked their payment notifications. I can share the UPI transaction reference number with you, and you can provide it to the vendor so they can trace the payment on their end.
+Customer: I already sent them the reference number but they say they cannot find it. This is ridiculous.
+Agent: I understand your frustration, Mr. Deshmukh. Let me try another approach. I can raise a UPI complaint through our bank's dispute resolution system. This will trigger a formal inquiry with NPCI and the receiving bank. The turnaround time for UPI disputes is 5 to 7 working days. However, there is another option. Since the transaction is successful from our end, I would recommend contacting Paytm customer support with the transaction reference number. They should be able to locate the payment in their system and credit it to the vendor.
+Customer: But the vendor is the one who should be doing this, not me. Why am I running around? I made the payment, my money is gone, and the vendor has not received it. This is your bank's problem, not mine.
+Agent: I completely understand your position, Mr. Deshmukh, and I agree this is not an ideal situation. Let me do this. I will raise the UPI dispute on your behalf right now. I will also send you an email with the complete transaction details including the NPCI reference that you can share with both the vendor and Paytm. This should help expedite the resolution. Additionally, I am escalating this to our technical team to understand why you are facing repeated UPI issues. They will review your UPI transaction history and reach out to you if needed.
+Customer: Fine, do whatever you need to do. I just want this resolved. If the vendor cancels my order because of this, I will hold the bank responsible.
+Agent: I will make sure this gets the highest priority, Mr. Deshmukh. You will receive the dispute reference number via SMS within the next 15 minutes. Is there anything else I can help you with?
+Customer: No. Just fix this problem permanently. Goodbye.
+Agent: I understand. We will work on resolving this. Thank you for calling Horizon Bank. Goodbye.
+
+======================================================================
+Total segments: 48
+Duration: 04:38
+======================================================================
